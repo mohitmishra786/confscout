@@ -1,50 +1,25 @@
 {
-  "lastUpdated": "2026-12-13T06:08:55.921560Z",
+  "lastUpdated": "2026-12-14T00:02:57.236121Z",
   "stats": {
-    "total": 1334,
-    "withOpenCFP": 186,
-    "withLocation": 1267,
+    "total": 1364,
+    "withOpenCFP": 212,
+    "withLocation": 1279,
     "byDomain": {
-        "general": 1067,
+        "general": 1083,
         "mobile": 4,
-        "software": 26,
-        "cloud": 21,
+        "software": 28,
+        "cloud": 24,
         "web": 19,
         "data": 8,
-        "security": 29,
-        "devops": 2,
+        "security": 30,
+        "devops": 8,
         "opensource": 18,
-        "ai": 57,
+        "ai": 59,
         "academic": 83
     }
 },
   "months": {
     "December 2026": [
-    {
-        "name": "Devfest Pune 2026",
-        "url": "https://devfest.gdgpune.in/",
-        "startDate": "2026-12-13",
-        "endDate": "2026-12-13",
-        "location": {
-            "city": "Pune",
-            "country": "India",
-            "raw": "Pune (India)",
-            "lat": 20.5937,
-            "lng": 78.9629
-        },
-        "online": false,
-        "cfp": {
-            "url": "https://sessionize.com/devfest-pune-2026/",
-            "endDate": "2026-11-15",
-            "daysRemaining": -29,
-            "status": "closed"
-        },
-        "source": "developers.events",
-        "domain": "general",
-        "subDomains": [],
-        "tags": [],
-        "id": "49acabec33d3"
-    },
     {
         "name": "DevFest Luxor",
         "url": "https://gdg.community.dev/events/details/google-gdg-cloud-egypt-presents-devfest-luxor-cloud-tech-amp-ai-powered-by-gdg-cloud-egypt/",
@@ -59,7 +34,7 @@
         "cfp": {
             "url": "https://app.advocu.com/events/6b1578e2b8ad88082c709d9d",
             "endDate": "2026-12-13",
-            "daysRemaining": -1,
+            "daysRemaining": -2,
             "status": "closed"
         },
         "source": "developers.events",
@@ -82,7 +57,7 @@
         "cfp": {
             "url": "https://pretalx.com/tit2026te/cfp",
             "endDate": "2026-10-30",
-            "daysRemaining": -45,
+            "daysRemaining": -46,
             "status": "closed"
         },
         "source": "developers.events",
@@ -107,7 +82,7 @@
         "cfp": {
             "url": "https://sessionize.com/gloabal-ai-nights-sofia/",
             "endDate": "2026-11-27",
-            "daysRemaining": -17,
+            "daysRemaining": -18,
             "status": "closed"
         },
         "source": "developers.events",
@@ -130,7 +105,7 @@
         "cfp": {
             "url": "https://sessionize.com/12-reasons-why-with-tech-experts-co",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -153,7 +128,7 @@
         "cfp": {
             "url": "https://sessionize.com/amp-day-Luxembourg-2026/",
             "endDate": "2026-09-30",
-            "daysRemaining": -75,
+            "daysRemaining": -76,
             "status": "closed"
         },
         "source": "developers.events",
@@ -176,7 +151,7 @@
         "cfp": {
             "url": "https://aiconference.dev/cfp",
             "endDate": "2026-06-01",
-            "daysRemaining": -196,
+            "daysRemaining": -197,
             "status": "closed"
         },
         "source": "developers.events",
@@ -204,7 +179,7 @@
         "cfp": {
             "url": "https://sessionize.com/biztech-conf-2026/",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -229,7 +204,7 @@
         "cfp": {
             "url": "https://app.advocu.com/events/6af720c8b2c6df92d6cb562b",
             "endDate": "2026-12-01",
-            "daysRemaining": -13,
+            "daysRemaining": -14,
             "status": "closed"
         },
         "source": "developers.events",
@@ -254,7 +229,7 @@
         "cfp": {
             "url": "https://sessionize.com/bsides-rdu-2026",
             "endDate": "2026-07-31",
-            "daysRemaining": -136,
+            "daysRemaining": -137,
             "status": "closed"
         },
         "source": "developers.events",
@@ -277,7 +252,7 @@
         "cfp": {
             "url": "https://sessionize.com/net-conf-2026-by-dotnetliguria/",
             "endDate": "2026-12-14",
-            "daysRemaining": 0,
+            "daysRemaining": -1,
             "status": "closed"
         },
         "source": "developers.events",
@@ -302,7 +277,7 @@
         "cfp": {
             "url": "https://app.advocu.com/events/6a9ffed04f57bc69c8b5a33f",
             "endDate": "2026-11-19",
-            "daysRemaining": -25,
+            "daysRemaining": -26,
             "status": "closed"
         },
         "source": "developers.events",
@@ -310,6 +285,31 @@
         "subDomains": [],
         "tags": [],
         "id": "98436764f6a1"
+    },
+    {
+        "name": "GDG DevFest Messina 2026 Special Edition",
+        "url": "https://gdg.community.dev/events/details/google-gdg-nebrodi-presents-gdg-devfest-messina-2026-special-edition/",
+        "startDate": "2026-12-18",
+        "endDate": "2026-12-25",
+        "location": {
+            "city": "Messina",
+            "country": "Italy",
+            "raw": "Messina (Italy)",
+            "lat": 41.8719,
+            "lng": 12.5674
+        },
+        "online": false,
+        "cfp": {
+            "url": "https://app.advocu.com/events/6b1849d5b8ad88082c71f6d4",
+            "endDate": "2026-12-13",
+            "daysRemaining": -2,
+            "status": "closed"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "2e131953c25f"
     },
     {
         "name": "DevFest Makassar 2026",
@@ -325,7 +325,7 @@
         "cfp": {
             "url": "https://app.advocu.com/events/6aa51ac5ea76a59aea643b41",
             "endDate": "2026-12-04",
-            "daysRemaining": -10,
+            "daysRemaining": -11,
             "status": "closed"
         },
         "source": "developers.events",
@@ -348,7 +348,7 @@
         "cfp": {
             "url": "https://app.advocu.com/events/6a5235429780e1cd15fb33a2",
             "endDate": "2026-10-02",
-            "daysRemaining": -73,
+            "daysRemaining": -74,
             "status": "closed"
         },
         "source": "developers.events",
@@ -373,7 +373,7 @@
         "cfp": {
             "url": "https://pretalx.com/scipy-india-2026/cfp",
             "endDate": "2026-10-19",
-            "daysRemaining": -56,
+            "daysRemaining": -57,
             "status": "closed"
         },
         "source": "developers.events",
@@ -396,7 +396,7 @@
         "cfp": {
             "url": "https://app.advocu.com/events/6a9bb96542672a2cc8ee3dcb",
             "endDate": "2026-12-07",
-            "daysRemaining": -7,
+            "daysRemaining": -8,
             "status": "closed"
         },
         "source": "developers.events",
@@ -419,7 +419,7 @@
         "cfp": {
             "url": "https://app.advocu.com/events/6abc22659716fe1c1a4f408f",
             "endDate": "2026-11-15",
-            "daysRemaining": -29,
+            "daysRemaining": -30,
             "status": "closed"
         },
         "source": "developers.events",
@@ -442,7 +442,7 @@
         "cfp": {
             "url": "https://sessionize.com/power-platform-days-barcelona-2026/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -465,7 +465,7 @@
         "cfp": {
             "url": "https://sessionize.com/devfest-kgl-26/",
             "endDate": "2026-12-01",
-            "daysRemaining": -13,
+            "daysRemaining": -14,
             "status": "closed"
         },
         "source": "developers.events",
@@ -488,7 +488,7 @@
         "cfp": {
             "url": "https://app.advocu.com/events/6ac93617743dfd55736738f7",
             "endDate": "2026-12-02",
-            "daysRemaining": -12,
+            "daysRemaining": -13,
             "status": "closed"
         },
         "source": "developers.events",
@@ -511,7 +511,7 @@
         "cfp": {
             "url": "https://sessionize.com/devfest-bujumbura-2026/",
             "endDate": "2026-12-05",
-            "daysRemaining": -9,
+            "daysRemaining": -10,
             "status": "closed"
         },
         "source": "developers.events",
@@ -534,7 +534,7 @@
         "cfp": {
             "url": "https://app.advocu.com/events/6b0c1a94a932feae342378eb",
             "endDate": "2026-12-13",
-            "daysRemaining": -1,
+            "daysRemaining": -2,
             "status": "closed"
         },
         "source": "developers.events",
@@ -583,7 +583,7 @@
         "cfp": {
             "url": "https://sessionize.com/gdg-devfest-surat-2026/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -608,7 +608,7 @@
         "cfp": {
             "url": "https://in10t.ai/cfp/devopsdays-tlv-2026",
             "endDate": "2026-09-25",
-            "daysRemaining": -80,
+            "daysRemaining": -81,
             "status": "closed"
         },
         "source": "developers.events",
@@ -633,7 +633,7 @@
         "cfp": {
             "url": "https://app.advocu.com/events/6a7b4cfd7d5bd32035edfac0",
             "endDate": "2026-10-01",
-            "daysRemaining": -74,
+            "daysRemaining": -75,
             "status": "closed"
         },
         "source": "developers.events",
@@ -656,7 +656,7 @@
         "cfp": {
             "url": "https://app.advocu.com/events/6ac81f21f1c4c2b07c738d40",
             "endDate": "2026-10-20",
-            "daysRemaining": -55,
+            "daysRemaining": -56,
             "status": "closed"
         },
         "source": "developers.events",
@@ -681,7 +681,7 @@
         "cfp": {
             "url": "https://sessionize.com/dnc26/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -704,7 +704,7 @@
         "cfp": {
             "url": "https://sessionize.com/aws-community-day-lahore-2026",
             "endDate": "2026-11-22",
-            "daysRemaining": -22,
+            "daysRemaining": -23,
             "status": "closed"
         },
         "source": "developers.events",
@@ -729,7 +729,7 @@
         "cfp": {
             "url": "https://app.advocu.com/events/6aa7b71cd69910521dd03d4a",
             "endDate": "2026-12-05",
-            "daysRemaining": -9,
+            "daysRemaining": -10,
             "status": "closed"
         },
         "source": "developers.events",
@@ -752,7 +752,7 @@
         "cfp": {
             "url": "https://app.advocu.com/events/69f8c1fdb1612f04884dd4d5",
             "endDate": "2026-12-30",
-            "daysRemaining": 16,
+            "daysRemaining": 15,
             "status": "open"
         },
         "source": "developers.events",
@@ -777,8 +777,8 @@
         "cfp": {
             "url": "https://sessionize.com/eventos-albacete-2026/",
             "endDate": "2026-12-15",
-            "daysRemaining": 1,
-            "status": "open"
+            "daysRemaining": 0,
+            "status": "closed"
         },
         "source": "developers.events",
         "domain": "general",
@@ -800,7 +800,7 @@
         "cfp": {
             "url": "https://sessionize.com/acm-ieee-wie-twin-cities/",
             "endDate": "2026-12-31",
-            "daysRemaining": 17,
+            "daysRemaining": 16,
             "status": "open"
         },
         "source": "developers.events",
@@ -825,7 +825,7 @@
         "cfp": {
             "url": "https://aiconf.asia/2027/#cfs",
             "endDate": "2026-11-01",
-            "daysRemaining": -43,
+            "daysRemaining": -44,
             "status": "closed"
         },
         "source": "developers.events",
@@ -850,7 +850,7 @@
         "cfp": {
             "url": "https://conference-hall.io/snowcamp-2027",
             "endDate": "2026-10-15",
-            "daysRemaining": -60,
+            "daysRemaining": -61,
             "status": "closed"
         },
         "source": "developers.events",
@@ -875,7 +875,7 @@
         "cfp": {
             "url": "https://upstream.snowxa.com/submissions",
             "endDate": "2026-11-19",
-            "daysRemaining": -25,
+            "daysRemaining": -26,
             "status": "closed"
         },
         "source": "developers.events",
@@ -900,7 +900,7 @@
         "cfp": {
             "url": "https://fossunited.org/dashboard/cfp/all/mangalore/mangalorefoss",
             "endDate": "2026-10-19",
-            "daysRemaining": -56,
+            "daysRemaining": -57,
             "status": "closed"
         },
         "source": "developers.events",
@@ -925,7 +925,7 @@
         "cfp": {
             "url": "https://sessionize.com/techmang27-professional-edition/",
             "endDate": "2027-01-09",
-            "daysRemaining": 26,
+            "daysRemaining": 25,
             "status": "open"
         },
         "source": "developers.events",
@@ -948,7 +948,7 @@
         "cfp": {
             "url": "https://sessionize.com/sugcon-global-virtual-2027/",
             "endDate": "2026-11-20",
-            "daysRemaining": -24,
+            "daysRemaining": -25,
             "status": "closed"
         },
         "source": "developers.events",
@@ -973,7 +973,7 @@
         "cfp": {
             "url": "https://sessionize.com/data-community-day-austria-2027/",
             "endDate": "2026-10-04",
-            "daysRemaining": -71,
+            "daysRemaining": -72,
             "status": "closed"
         },
         "source": "developers.events",
@@ -996,7 +996,7 @@
         "cfp": {
             "url": "https://sessionize.com/governance-security-summit-19-20-j",
             "endDate": "2026-08-20",
-            "daysRemaining": -116,
+            "daysRemaining": -117,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1004,6 +1004,31 @@
         "subDomains": [],
         "tags": [],
         "id": "fa5a18f50fd6"
+    },
+    {
+        "name": "Conf42 DevOps 2027",
+        "url": "https://www.conf42.com/devops2027",
+        "startDate": "2027-01-21",
+        "endDate": "2027-01-21",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-devops-2027",
+            "endDate": "2026-12-24",
+            "daysRemaining": 9,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "software",
+        "subDomains": [
+            "devops"
+        ],
+        "tags": [],
+        "id": "3e0102146878"
     },
     {
         "name": "Bitbash 2027",
@@ -1021,7 +1046,7 @@
         "cfp": {
             "url": "https://sessionize.com/bitbash-2027",
             "endDate": "2026-09-15",
-            "daysRemaining": -90,
+            "daysRemaining": -91,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1046,7 +1071,7 @@
         "cfp": {
             "url": "https://sessionize.com/phpbenelux-2027",
             "endDate": "2026-10-21",
-            "daysRemaining": -54,
+            "daysRemaining": -55,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1071,7 +1096,7 @@
         "cfp": {
             "url": "https://app.advocu.com/public/gde/events/6ab6431fd57d8d687a5e9d16?cfpid=6ab64a2ad57d8d687a5e9d26",
             "endDate": "2026-11-01",
-            "daysRemaining": -43,
+            "daysRemaining": -44,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1096,7 +1121,7 @@
         "cfp": {
             "url": "https://sessionize.com/dotnetsat2027pn/",
             "endDate": "2026-11-12",
-            "daysRemaining": -32,
+            "daysRemaining": -33,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1121,7 +1146,7 @@
         "cfp": {
             "url": "https://sessionize.com/alohai-2026/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1146,7 +1171,7 @@
         "cfp": {
             "url": "https://talks.devopsdays.org/devopsdays-vitoria-2027/",
             "endDate": "2026-12-09",
-            "daysRemaining": -5,
+            "daysRemaining": -6,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1173,7 +1198,7 @@
         "cfp": {
             "url": "https://sessionize.com/ndc-london-2027/",
             "endDate": "2026-08-30",
-            "daysRemaining": -106,
+            "daysRemaining": -107,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1198,7 +1223,7 @@
         "cfp": {
             "url": "https://cfp.fun-ocaml.com/fun-ocaml-2027-bengaluru/cfp",
             "endDate": "2026-09-30",
-            "daysRemaining": -75,
+            "daysRemaining": -76,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1221,7 +1246,7 @@
         "cfp": {
             "url": "https://sessionize.com/ebpf-security-summit-2027/",
             "endDate": "2026-11-24",
-            "daysRemaining": -20,
+            "daysRemaining": -21,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1246,7 +1271,7 @@
         "cfp": {
             "url": "https://pretalx.com/drupal-4-gov-2027-2026/cfp",
             "endDate": "2026-11-15",
-            "daysRemaining": -29,
+            "daysRemaining": -30,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1271,7 +1296,7 @@
         "cfp": {
             "url": "https://sessionize.com/mysql-belgian-days-2027/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1298,7 +1323,7 @@
         "cfp": {
             "url": "https://2027.fosdempgday.org/callforpapers/",
             "endDate": "2026-12-01",
-            "daysRemaining": -13,
+            "daysRemaining": -14,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1323,7 +1348,7 @@
         "cfp": {
             "url": "https://sessionize.com/codeandcompliance_jan2027/",
             "endDate": "2026-12-07",
-            "daysRemaining": -7,
+            "daysRemaining": -8,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1331,6 +1356,35 @@
         "subDomains": [],
         "tags": [],
         "id": "4de1c5e87a0f"
+    },
+    {
+        "name": "CISC 2027",
+        "url": "https://cisc2027.vercel.app/",
+        "startDate": "2027-01-28",
+        "endDate": "2027-01-30",
+        "location": {
+            "city": "Angamaly",
+            "country": "India",
+            "raw": "Angamaly (India)",
+            "lat": 20.5937,
+            "lng": 78.9629
+        },
+        "online": false,
+        "cfp": {
+            "url": "https://cisc2027.vercel.app/#cfp",
+            "endDate": "2027-01-05",
+            "daysRemaining": 21,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "sources": [
+            "developers.events",
+            "wikicfp"
+        ],
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "af8533e31fc1"
     },
     {
         "name": "FOSSapalooza",
@@ -1348,7 +1402,7 @@
         "cfp": {
             "url": "https://pretalx.com/fossapalooza-2027/cfp",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1373,7 +1427,7 @@
         "cfp": {
             "url": "https://sessionize.com/datasatdk-2027/",
             "endDate": "2026-11-14",
-            "daysRemaining": -30,
+            "daysRemaining": -31,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1398,7 +1452,7 @@
         "cfp": {
             "url": "https://fosdem.org/2027/news/call-for-main-track/",
             "endDate": "2026-11-16",
-            "daysRemaining": -28,
+            "daysRemaining": -29,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1423,7 +1477,7 @@
         "cfp": {
             "url": "https://pretalx.com/aquesa-fex/cfp",
             "endDate": "2026-12-01",
-            "daysRemaining": -13,
+            "daysRemaining": -14,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1448,7 +1502,7 @@
         "cfp": {
             "url": "https://app.advocu.com/events/6adb23252cc193a61d3372f3",
             "endDate": "2027-01-23",
-            "daysRemaining": 40,
+            "daysRemaining": 39,
             "status": "open"
         },
         "source": "developers.events",
@@ -1475,7 +1529,7 @@
         "cfp": {
             "url": "https://cfp.cfgmgmtcamp.org/ghent2027/cfp",
             "endDate": "2026-10-20",
-            "daysRemaining": -55,
+            "daysRemaining": -56,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1500,7 +1554,7 @@
         "cfp": {
             "url": "https://pretalx.com/openembedded-workshop-2027/cfp",
             "endDate": "2026-12-20",
-            "daysRemaining": 6,
+            "daysRemaining": 5,
             "status": "open"
         },
         "source": "developers.events",
@@ -1525,7 +1579,7 @@
         "cfp": {
             "url": "https://sessionize.com/swetugg-stockholm-2027/",
             "endDate": "2026-10-11",
-            "daysRemaining": -64,
+            "daysRemaining": -65,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1550,7 +1604,7 @@
         "cfp": {
             "url": "https://sessionize.com/fabric-february-2027",
             "endDate": "2026-10-01",
-            "daysRemaining": -74,
+            "daysRemaining": -75,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1575,7 +1629,7 @@
         "cfp": {
             "url": "https://cfp.arcticonference.com",
             "endDate": "2026-10-16",
-            "daysRemaining": -59,
+            "daysRemaining": -60,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1600,7 +1654,7 @@
         "cfp": {
             "url": "https://conference-hall.io/epitech-summit-2027",
             "endDate": "2026-10-19",
-            "daysRemaining": -56,
+            "daysRemaining": -57,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1626,7 +1680,7 @@
         "cfp": {
             "url": "https://sessionize.com/quarkusdev2027/",
             "endDate": "2026-12-04",
-            "daysRemaining": -10,
+            "daysRemaining": -11,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1649,7 +1703,7 @@
         "cfp": {
             "url": "https://sessionize.com/cloud-tech-tallinn-2027",
             "endDate": "2026-09-15",
-            "daysRemaining": -90,
+            "daysRemaining": -91,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1657,6 +1711,29 @@
         "subDomains": [],
         "tags": [],
         "id": "5d2184c82410"
+    },
+    {
+        "name": "Conf42 FinOps 2027",
+        "url": "https://www.conf42.com/finops2027",
+        "startDate": "2027-02-04",
+        "endDate": "2027-02-04",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-finops-2027",
+            "endDate": "2027-01-07",
+            "daysRemaining": 23,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "19ac23abf2da"
     },
     {
         "name": "DevFest Stockholm",
@@ -1674,7 +1751,7 @@
         "cfp": {
             "url": "https://app.advocu.com/public/gde/events/6af20a16ac782e9f31fbf4d8",
             "endDate": "2027-01-08",
-            "daysRemaining": 25,
+            "daysRemaining": 24,
             "status": "open"
         },
         "source": "developers.events",
@@ -1699,7 +1776,7 @@
         "cfp": {
             "url": "https://halfstackconf.com/cfp",
             "endDate": "2027-02-05",
-            "daysRemaining": 53,
+            "daysRemaining": 52,
             "status": "open"
         },
         "source": "developers.events",
@@ -1722,7 +1799,7 @@
         "cfp": {
             "url": "https://app.advocu.com/events/6af5696ba12308ce93c3e833",
             "endDate": "2027-01-01",
-            "daysRemaining": 18,
+            "daysRemaining": 17,
             "status": "open"
         },
         "source": "developers.events",
@@ -1747,7 +1824,7 @@
         "cfp": {
             "url": "https://sessionize.com/wintertech-27",
             "endDate": "2027-01-10",
-            "daysRemaining": 27,
+            "daysRemaining": 26,
             "status": "open"
         },
         "source": "developers.events",
@@ -1772,7 +1849,7 @@
         "cfp": {
             "url": "https://sessionize.com/jfokus-2027/",
             "endDate": "2026-09-30",
-            "daysRemaining": -75,
+            "daysRemaining": -76,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1797,7 +1874,7 @@
         "cfp": {
             "url": "https://sessionize.com/eldk27",
             "endDate": "2026-08-31",
-            "daysRemaining": -105,
+            "daysRemaining": -106,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1822,7 +1899,7 @@
         "cfp": {
             "url": "https://sessionize.com/aidevworld-2027",
             "endDate": "2026-09-18",
-            "daysRemaining": -87,
+            "daysRemaining": -88,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1847,7 +1924,7 @@
         "cfp": {
             "url": "https://sessionize.com/developerweek-2027",
             "endDate": "2026-09-18",
-            "daysRemaining": -87,
+            "daysRemaining": -88,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1872,7 +1949,7 @@
         "cfp": {
             "url": "https://sessionize.com/productworld-2027",
             "endDate": "2026-09-18",
-            "daysRemaining": -87,
+            "daysRemaining": -88,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1897,7 +1974,7 @@
         "cfp": {
             "url": "https://sessionize.com/opsworld-2027",
             "endDate": "2026-09-18",
-            "daysRemaining": -87,
+            "daysRemaining": -88,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1922,7 +1999,7 @@
         "cfp": {
             "url": "https://sessionize.com/london-containerdays-and-ai-context-2027",
             "endDate": "2026-11-15",
-            "daysRemaining": -29,
+            "daysRemaining": -30,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1947,7 +2024,7 @@
         "cfp": {
             "url": "https://sessionize.com/dynamicscon-regional-europe-2027",
             "endDate": "2026-12-03",
-            "daysRemaining": -11,
+            "daysRemaining": -12,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1972,7 +2049,7 @@
         "cfp": {
             "url": "https://indico.cern.ch/event/1720940/abstracts/",
             "endDate": "2026-11-08",
-            "daysRemaining": -36,
+            "daysRemaining": -37,
             "status": "closed"
         },
         "source": "developers.events",
@@ -1997,7 +2074,7 @@
         "cfp": {
             "url": "https://appv2.sessionboard.com/submit/perform-2027/6d9d72fe-ae00-4553-8d33-48724216863b",
             "endDate": "2026-08-28",
-            "daysRemaining": -108,
+            "daysRemaining": -109,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2020,7 +2097,7 @@
         "cfp": {
             "url": "https://sessionize.com/power-bi-summit-16-17-februar-2027",
             "endDate": "2026-09-17",
-            "daysRemaining": -88,
+            "daysRemaining": -89,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2045,7 +2122,7 @@
         "cfp": {
             "url": "https://sessionize.com/open-source-forum-2027/",
             "endDate": "2026-12-06",
-            "daysRemaining": -8,
+            "daysRemaining": -9,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2070,7 +2147,7 @@
         "cfp": {
             "url": "https://conference-hall.io/touraine-tech-2027",
             "endDate": "2026-11-01",
-            "daysRemaining": -43,
+            "daysRemaining": -44,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2078,6 +2155,29 @@
         "subDomains": [],
         "tags": [],
         "id": "df5b684d9a30"
+    },
+    {
+        "name": "Conf42 Software Factory 2027",
+        "url": "https://www.conf42.com/softwarefactory2027",
+        "startDate": "2027-02-18",
+        "endDate": "2027-02-18",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-softwarefactory-2027",
+            "endDate": "2027-01-21",
+            "daysRemaining": 37,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "71434ad7ef94"
     },
     {
         "name": "Voxxed Days Ticino",
@@ -2095,7 +2195,7 @@
         "cfp": {
             "url": "https://vdt27.cfp.dev/",
             "endDate": "2026-10-23",
-            "daysRemaining": -52,
+            "daysRemaining": -53,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2120,8 +2220,8 @@
         "cfp": {
             "url": "https://sessionize.com/global-power-platform-bootcamp-barcelona2027/",
             "endDate": "2026-12-15",
-            "daysRemaining": 1,
-            "status": "open"
+            "daysRemaining": 0,
+            "status": "closed"
         },
         "source": "developers.events",
         "sources": [
@@ -2146,7 +2246,7 @@
         "cfp": {
             "url": "https://sessionize.com/gppb2027pl/",
             "endDate": "2027-01-03",
-            "daysRemaining": 20,
+            "daysRemaining": 19,
             "status": "open"
         },
         "source": "developers.events",
@@ -2169,7 +2269,7 @@
         "cfp": {
             "url": "https://sessionize.com/global-power-platform-bootcamp-2027-aba/",
             "endDate": "2027-02-05",
-            "daysRemaining": 53,
+            "daysRemaining": 52,
             "status": "open"
         },
         "source": "developers.events",
@@ -2194,7 +2294,7 @@
         "cfp": {
             "url": "https://sessionize.com/powerplatform-bootcamp-valencia-2027",
             "endDate": "2027-01-21",
-            "daysRemaining": 38,
+            "daysRemaining": 37,
             "status": "open"
         },
         "source": "developers.events",
@@ -2219,7 +2319,7 @@
         "cfp": {
             "url": "https://sessionize.com/GPPB-2027-Copenhagen-Denmark/",
             "endDate": "2027-01-15",
-            "daysRemaining": 32,
+            "daysRemaining": 31,
             "status": "open"
         },
         "source": "developers.events",
@@ -2244,7 +2344,7 @@
         "cfp": {
             "url": "https://pretalx.com/autoresearch-berlin-2027/cfp",
             "endDate": "2026-12-05",
-            "daysRemaining": -9,
+            "daysRemaining": -10,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2269,7 +2369,7 @@
         "cfp": {
             "url": "https://sessionize.com/global-ai-bootcamp-castellon-2027/",
             "endDate": "2027-01-18",
-            "daysRemaining": 35,
+            "daysRemaining": 34,
             "status": "open"
         },
         "source": "developers.events",
@@ -2294,7 +2394,7 @@
         "cfp": {
             "url": "https://sessionize.com/ddd-melbourne-2027",
             "endDate": "2026-09-30",
-            "daysRemaining": -75,
+            "daysRemaining": -76,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2319,7 +2419,7 @@
         "cfp": {
             "url": "https://sessionize.com/ai-software-factory-summit-2027",
             "endDate": "2026-09-30",
-            "daysRemaining": -75,
+            "daysRemaining": -76,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2344,8 +2444,8 @@
         "cfp": {
             "url": "https://sessionize.com/containerdays-ai-context-warsaw-2027/",
             "endDate": "2026-12-15",
-            "daysRemaining": 1,
-            "status": "open"
+            "daysRemaining": 0,
+            "status": "closed"
         },
         "source": "developers.events",
         "domain": "cloud",
@@ -2369,7 +2469,7 @@
         "cfp": {
             "url": "https://sessionize.com/sql-konferenz-2027",
             "endDate": "2026-10-04",
-            "daysRemaining": -71,
+            "daysRemaining": -72,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2392,7 +2492,7 @@
         "cfp": {
             "url": "https://www.deque.com/axe-con/call-for-presenters/",
             "endDate": "2026-10-30",
-            "daysRemaining": -45,
+            "daysRemaining": -46,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2417,7 +2517,7 @@
         "cfp": {
             "url": "https://pretalx.com/alposs-2027/cfp",
             "endDate": "2026-11-02",
-            "daysRemaining": -42,
+            "daysRemaining": -43,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2442,7 +2542,7 @@
         "cfp": {
             "url": "https://pretalx.com/embedded-testing-27/cfp",
             "endDate": "2026-11-29",
-            "daysRemaining": -15,
+            "daysRemaining": -16,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2467,7 +2567,7 @@
         "cfp": {
             "url": "https://sessionize.com/platformcon-live-day-san-francisco",
             "endDate": "2026-10-04",
-            "daysRemaining": -71,
+            "daysRemaining": -72,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2492,7 +2592,7 @@
         "cfp": {
             "url": "https://sessionize.com/nordevcon-2027",
             "endDate": "2026-09-30",
-            "daysRemaining": -75,
+            "daysRemaining": -76,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2517,7 +2617,7 @@
         "cfp": {
             "url": "https://sessionize.com/apres-cyber-slopes-summit-2027/",
             "endDate": "2026-11-20",
-            "daysRemaining": -24,
+            "daysRemaining": -25,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2542,7 +2642,7 @@
         "cfp": {
             "url": "https://confoo.ca/en/2027/call-for-papers",
             "endDate": "2026-09-20",
-            "daysRemaining": -85,
+            "daysRemaining": -86,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2550,6 +2650,31 @@
         "subDomains": [],
         "tags": [],
         "id": "ff9ea5e5ec7c"
+    },
+    {
+        "name": "SREday Warsaw 2027 Q1",
+        "url": "https://sreday.com/2027-warsaw-q1/",
+        "startDate": "2027-02-24",
+        "endDate": "2027-02-24",
+        "location": {
+            "city": "Warsaw",
+            "country": "Poland",
+            "raw": "Warsaw (Poland)",
+            "lat": 52.2297,
+            "lng": 21.0122
+        },
+        "online": false,
+        "cfp": {
+            "url": "https://cfp.ninja/e/sreday-2027-warsaw-q1",
+            "endDate": "2027-01-27",
+            "daysRemaining": 43,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "devops",
+        "subDomains": [],
+        "tags": [],
+        "id": "5d17f9393261"
     },
     {
         "name": "Elastic{ON}",
@@ -2567,7 +2692,7 @@
         "cfp": {
             "url": "https://sessionize.com/elasticon-tour/",
             "endDate": "2026-08-31",
-            "daysRemaining": -105,
+            "daysRemaining": -106,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2592,7 +2717,7 @@
         "cfp": {
             "url": "https://pretalx.com/bsides-tirol-2027/cfp",
             "endDate": "2026-11-15",
-            "daysRemaining": -29,
+            "daysRemaining": -30,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2600,6 +2725,31 @@
         "subDomains": [],
         "tags": [],
         "id": "921659b41007"
+    },
+    {
+        "name": "PLATFORMday NYC 2027 Q1",
+        "url": "https://platformday.com/2027-nyc-q1/",
+        "startDate": "2027-02-25",
+        "endDate": "2027-02-25",
+        "location": {
+            "city": "New York, NY",
+            "country": "USA",
+            "raw": "New York, NY (USA)",
+            "lat": 40.7128,
+            "lng": -74.006
+        },
+        "online": false,
+        "cfp": {
+            "url": "https://cfp.ninja/e/platformday-2027-nyc-q1",
+            "endDate": "2027-01-28",
+            "daysRemaining": 44,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "f70d76024aa0"
     },
     {
         "name": "Databricks Sk\u00e5ne Meetup 2027",
@@ -2617,7 +2767,7 @@
         "cfp": {
             "url": "https://sessionize.com/databricks-skane-meetup-feb-2027/",
             "endDate": "2027-02-07",
-            "daysRemaining": 55,
+            "daysRemaining": 54,
             "status": "open"
         },
         "source": "developers.events",
@@ -2642,7 +2792,7 @@
         "cfp": {
             "url": "https://sessionize.com/m365-community-day-st-louis-2027/",
             "endDate": "2026-12-31",
-            "daysRemaining": 17,
+            "daysRemaining": 16,
             "status": "open"
         },
         "source": "developers.events",
@@ -2665,7 +2815,7 @@
         "cfp": {
             "url": "https://pretalx.com/pycon-namibia-2027/cfp",
             "endDate": "2026-10-15",
-            "daysRemaining": -60,
+            "daysRemaining": -61,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2690,7 +2840,7 @@
         "cfp": {
             "url": "https://pretalx.com/bob-2027/cfp",
             "endDate": "2026-11-02",
-            "daysRemaining": -42,
+            "daysRemaining": -43,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2715,7 +2865,7 @@
         "cfp": {
             "url": "https://sessionize.com/infrafriday2027pn/",
             "endDate": "2026-11-29",
-            "daysRemaining": -15,
+            "daysRemaining": -16,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2723,6 +2873,31 @@
         "subDomains": [],
         "tags": [],
         "id": "11ed79f3ac11"
+    },
+    {
+        "name": "SREday NYC 2027 Q1",
+        "url": "https://sreday.com/2027-nyc-q1/",
+        "startDate": "2027-02-26",
+        "endDate": "2027-02-26",
+        "location": {
+            "city": "New York, NY",
+            "country": "USA",
+            "raw": "New York, NY (USA)",
+            "lat": 40.7128,
+            "lng": -74.006
+        },
+        "online": false,
+        "cfp": {
+            "url": "https://cfp.ninja/e/sreday-2027-nyc-q1",
+            "endDate": "2027-01-29",
+            "daysRemaining": 45,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "devops",
+        "subDomains": [],
+        "tags": [],
+        "id": "1d1ac066daa7"
     },
     {
         "name": "Adopting Bitcoin Cape Town 2027",
@@ -2740,7 +2915,7 @@
         "cfp": {
             "url": "https://pretalx.com/abct27/cfp",
             "endDate": "2027-02-01",
-            "daysRemaining": 49,
+            "daysRemaining": 48,
             "status": "open"
         },
         "source": "developers.events",
@@ -2765,7 +2940,7 @@
         "cfp": {
             "url": "https://sessionize.com/dataminds-saturday-2027/",
             "endDate": "2026-12-13",
-            "daysRemaining": -1,
+            "daysRemaining": -2,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2790,7 +2965,7 @@
         "cfp": {
             "url": "https://sessionize.com/pydata-venice-day/",
             "endDate": "2026-12-22",
-            "daysRemaining": 8,
+            "daysRemaining": 7,
             "status": "open"
         },
         "source": "developers.events",
@@ -2815,7 +2990,7 @@
         "cfp": {
             "url": "https://sessionize.com/bsidesmty-2027/",
             "endDate": "2027-01-08",
-            "daysRemaining": 25,
+            "daysRemaining": 24,
             "status": "open"
         },
         "source": "developers.events",
@@ -2840,7 +3015,7 @@
         "cfp": {
             "url": "https://docs.google.com/forms/d/e/1FAIpQLSdTdYXdgDPnmpgZYU-Z3xK4VWmMwbHJCBNHd5xB2CRxIyCxTw/viewform",
             "endDate": "2027-01-10",
-            "daysRemaining": 27,
+            "daysRemaining": 26,
             "status": "open"
         },
         "source": "developers.events",
@@ -2867,7 +3042,7 @@
         "cfp": {
             "url": "https://sessionize.com/coderioja-2027",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -2894,7 +3069,7 @@
         "cfp": {
             "url": "https://www.javaland.eu/en/speaking/",
             "endDate": "2026-09-14",
-            "daysRemaining": -91,
+            "daysRemaining": -92,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2919,7 +3094,7 @@
         "cfp": {
             "url": "https://pretalx.com/mountain-camp-2027/cfp",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2944,7 +3119,7 @@
         "cfp": {
             "url": "https://pretalx.com/fossback27/cfp",
             "endDate": "2026-11-08",
-            "daysRemaining": -36,
+            "daysRemaining": -37,
             "status": "closed"
         },
         "source": "developers.events",
@@ -2967,7 +3142,7 @@
         "cfp": {
             "url": "https://sessionize.com/azure-ai-connect-2027/",
             "endDate": "2027-01-30",
-            "daysRemaining": 47,
+            "daysRemaining": 46,
             "status": "open"
         },
         "source": "developers.events",
@@ -2992,7 +3167,7 @@
         "cfp": {
             "url": "https://sessionize.com/bizappslatamsummit-27/",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -3000,6 +3175,31 @@
         "subDomains": [],
         "tags": [],
         "id": "a9d5bab43997"
+    },
+    {
+        "name": "LLMday NYC 2027 Q1",
+        "url": "https://llmday.com/2027-nyc-q1/",
+        "startDate": "2027-03-02",
+        "endDate": "2027-03-02",
+        "location": {
+            "city": "New York, NY",
+            "country": "USA",
+            "raw": "New York, NY (USA)",
+            "lat": 40.7128,
+            "lng": -74.006
+        },
+        "online": false,
+        "cfp": {
+            "url": "https://cfp.ninja/e/llmday-2027-nyc-q1",
+            "endDate": "2027-02-02",
+            "daysRemaining": 49,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "ai",
+        "subDomains": [],
+        "tags": [],
+        "id": "48448dc64b38"
     },
     {
         "name": "Test Automation Days",
@@ -3017,7 +3217,7 @@
         "cfp": {
             "url": "https://www.testautomationdays.com/call-for-cases",
             "endDate": "2026-10-20",
-            "daysRemaining": -55,
+            "daysRemaining": -56,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3025,6 +3225,29 @@
         "subDomains": [],
         "tags": [],
         "id": "babbc1039714"
+    },
+    {
+        "name": "Conf42 Site Reliability Engineering (SRE) 2027",
+        "url": "https://www.conf42.com/sre2027",
+        "startDate": "2027-03-04",
+        "endDate": "2027-03-04",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-sre-2027",
+            "endDate": "2027-02-04",
+            "daysRemaining": 51,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "devops",
+        "subDomains": [],
+        "tags": [],
+        "id": "15121e3c6fbb"
     },
     {
         "name": "Voxxed Days CERN",
@@ -3042,7 +3265,7 @@
         "cfp": {
             "url": "https://vdcern27.cfp.dev/",
             "endDate": "2026-10-23",
-            "daysRemaining": -52,
+            "daysRemaining": -53,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3067,7 +3290,7 @@
         "cfp": {
             "url": "https://pretalx.com/wk27/submit/",
             "endDate": "2026-12-06",
-            "daysRemaining": -8,
+            "daysRemaining": -9,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3090,7 +3313,7 @@
         "cfp": {
             "url": "https://sessionize.com/bsideszagreb-2027/",
             "endDate": "2027-01-23",
-            "daysRemaining": 40,
+            "daysRemaining": 39,
             "status": "open"
         },
         "source": "developers.events",
@@ -3115,7 +3338,7 @@
         "cfp": {
             "url": "https://sessionize.com/global-ai-bootcamp-2027-valencia",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -3140,7 +3363,7 @@
         "cfp": {
             "url": "https://sessionize.com/adaptive-organizations-meet-architecture/",
             "endDate": "2026-11-15",
-            "daysRemaining": -29,
+            "daysRemaining": -30,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3165,7 +3388,7 @@
         "cfp": {
             "url": "https://sessionize.com/fabcon-2027-sqlcon-2027-workshops",
             "endDate": "2026-09-25",
-            "daysRemaining": -80,
+            "daysRemaining": -81,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3195,7 +3418,7 @@
         "cfp": {
             "url": "https://eventyay.com/fossasia/summit2027/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3220,7 +3443,7 @@
         "cfp": {
             "url": "https://sessionize.com/aws-san-francisco-womens-summit",
             "endDate": "2027-01-15",
-            "daysRemaining": 32,
+            "daysRemaining": 31,
             "status": "open"
         },
         "source": "developers.events",
@@ -3247,7 +3470,7 @@
         "cfp": {
             "url": "https://vdz27.cfp.dev/",
             "endDate": "2026-10-23",
-            "daysRemaining": -52,
+            "daysRemaining": -53,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3272,7 +3495,7 @@
         "cfp": {
             "url": "https://sessionize.com/incontro-devops-italia-idi-2027",
             "endDate": "2026-12-13",
-            "daysRemaining": -1,
+            "daysRemaining": -2,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3297,7 +3520,7 @@
         "cfp": {
             "url": "https://sessionize.com/navigate-2027",
             "endDate": "2026-10-30",
-            "daysRemaining": -45,
+            "daysRemaining": -46,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3322,7 +3545,7 @@
         "cfp": {
             "url": "https://pretalx.com/fossgis2027/cfp",
             "endDate": "2026-11-01",
-            "daysRemaining": -43,
+            "daysRemaining": -44,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3347,7 +3570,7 @@
         "cfp": {
             "url": "https://iated.org/inted/call_for_abstracts",
             "endDate": "2026-11-19",
-            "daysRemaining": -25,
+            "daysRemaining": -26,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3372,7 +3595,7 @@
         "cfp": {
             "url": "https://eventyay.com/fossasia/pgday2027/cfp",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3395,7 +3618,7 @@
         "cfp": {
             "url": "https://sessionize.com/monster-scale-summit-2027",
             "endDate": "2026-08-28",
-            "daysRemaining": -108,
+            "daysRemaining": -109,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3420,7 +3643,7 @@
         "cfp": {
             "url": "https://sessionize.com/future-tech-2027",
             "endDate": "2026-10-12",
-            "daysRemaining": -63,
+            "daysRemaining": -64,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3445,7 +3668,7 @@
         "cfp": {
             "url": "https://sessionize.com/decompiled-2027/",
             "endDate": "2025-10-16",
-            "daysRemaining": -424,
+            "daysRemaining": -425,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3470,7 +3693,7 @@
         "cfp": {
             "url": "https://conference-hall.io/devfest-nantes-2027",
             "endDate": "2026-11-22",
-            "daysRemaining": -22,
+            "daysRemaining": -23,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3495,7 +3718,7 @@
         "cfp": {
             "url": "https://sessionize.com/azureday-poland-2027/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3520,7 +3743,7 @@
         "cfp": {
             "url": "https://pretalx.com/bsides-limburg-2027/cfp",
             "endDate": "2026-11-12",
-            "daysRemaining": -32,
+            "daysRemaining": -33,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3545,7 +3768,7 @@
         "cfp": {
             "url": "https://sessionize.com/datatune-2027/",
             "endDate": "2026-11-15",
-            "daysRemaining": -29,
+            "daysRemaining": -30,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3568,7 +3791,7 @@
         "cfp": {
             "url": "https://pycon.sk/cfp/",
             "endDate": "2026-12-14",
-            "daysRemaining": 0,
+            "daysRemaining": -1,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3593,7 +3816,7 @@
         "cfp": {
             "url": "https://sessionize.com/maintainer-summit-eu-2027/",
             "endDate": "2026-12-01",
-            "daysRemaining": -13,
+            "daysRemaining": -14,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3618,7 +3841,7 @@
         "cfp": {
             "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/program/cfp/",
             "endDate": "2026-10-11",
-            "daysRemaining": -64,
+            "daysRemaining": -65,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3643,7 +3866,7 @@
         "cfp": {
             "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/kubernetes-on-edge-day/#call-for-proposals",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3670,7 +3893,7 @@
         "cfp": {
             "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/opentofu-day/#call-for-proposals",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3695,7 +3918,7 @@
         "cfp": {
             "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/platform-engineering-day/#call-for-proposals",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3720,7 +3943,7 @@
         "cfp": {
             "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/observability-day/#call-for-proposals",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3745,7 +3968,7 @@
         "cfp": {
             "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/ciliumcon/#call-for-proposals",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3770,7 +3993,7 @@
         "cfp": {
             "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/backstagecon/#call-for-proposals",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3795,7 +4018,7 @@
         "cfp": {
             "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/argocon/#call-for-proposals",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3820,7 +4043,7 @@
         "cfp": {
             "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/open-source-securitycon/#call-for-proposals",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3847,7 +4070,7 @@
         "cfp": {
             "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/agentics-day-mcp-agents/#call-for-proposals",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3872,7 +4095,7 @@
         "cfp": {
             "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/keycloakcon/#call-for-proposals",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3897,7 +4120,7 @@
         "cfp": {
             "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/cloud-native-ai-inference-day-europe/#call-for-proposals",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3922,7 +4145,7 @@
         "cfp": {
             "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/buildpacks-summit/#call-for-proposals",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3947,7 +4170,7 @@
         "cfp": {
             "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/fluxcon/#call-for-proposals",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3972,7 +4195,7 @@
         "cfp": {
             "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/neocloudcon/#call-for-proposals",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -3997,7 +4220,7 @@
         "cfp": {
             "url": "https://events.linuxfoundation.org/kubecon-cloudnativecon-europe/co-located-events/open-sovereign-ai-cloud-day/#call-for-proposals",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4022,7 +4245,7 @@
         "cfp": {
             "url": "https://sessionize.com/dawn-conferences-2027/",
             "endDate": "2026-12-18",
-            "daysRemaining": 4,
+            "daysRemaining": 3,
             "status": "open"
         },
         "source": "developers.events",
@@ -4047,7 +4270,7 @@
         "cfp": {
             "url": "https://sessionize.com/dawn-conferences-2027/",
             "endDate": "2026-12-13",
-            "daysRemaining": -1,
+            "daysRemaining": -2,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4070,7 +4293,7 @@
         "cfp": {
             "url": "https://sessionize.com/north-american-m365-summit-16-17-march",
             "endDate": "2026-10-17",
-            "daysRemaining": -58,
+            "daysRemaining": -59,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4095,7 +4318,7 @@
         "cfp": {
             "url": "https://sessionize.com/dawn-conferences-2027/",
             "endDate": "2026-12-18",
-            "daysRemaining": 4,
+            "daysRemaining": 3,
             "status": "open"
         },
         "source": "developers.events",
@@ -4118,7 +4341,7 @@
         "cfp": {
             "url": "https://sessionize.com/DWCNZ-2027/",
             "endDate": "2026-10-20",
-            "daysRemaining": -55,
+            "daysRemaining": -56,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4143,7 +4366,7 @@
         "cfp": {
             "url": "https://sessionize.com/programmable-2027-melbourne/",
             "endDate": "2026-11-27",
-            "daysRemaining": -17,
+            "daysRemaining": -18,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4168,7 +4391,7 @@
         "cfp": {
             "url": "https://sessionize.com/dawn-conferences-2027",
             "endDate": "2026-12-18",
-            "daysRemaining": 4,
+            "daysRemaining": 3,
             "status": "open"
         },
         "source": "developers.events",
@@ -4193,7 +4416,7 @@
         "cfp": {
             "url": "https://sessionize.com/ai-context-ny-co/",
             "endDate": "2027-01-04",
-            "daysRemaining": 21,
+            "daysRemaining": 20,
             "status": "open"
         },
         "source": "developers.events",
@@ -4218,7 +4441,7 @@
         "cfp": {
             "url": "https://2027.nordicpgday.org/cfp",
             "endDate": "2027-01-08",
-            "daysRemaining": 25,
+            "daysRemaining": 24,
             "status": "open"
         },
         "source": "developers.events",
@@ -4226,6 +4449,29 @@
         "subDomains": [],
         "tags": [],
         "id": "b26c39842295"
+    },
+    {
+        "name": "Conf42 DevSecOps 2027",
+        "url": "https://www.conf42.com/devsecops2027",
+        "startDate": "2027-03-18",
+        "endDate": "2027-03-18",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-devsecops-2027",
+            "endDate": "2027-02-18",
+            "daysRemaining": 65,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "0c8b6ecec19a"
     },
     {
         "name": "Programmable Sydney 2027",
@@ -4243,7 +4489,7 @@
         "cfp": {
             "url": "https://sessionize.com/programmable-2027-sydney/",
             "endDate": "2026-11-27",
-            "daysRemaining": -17,
+            "daysRemaining": -18,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4268,7 +4514,7 @@
         "cfp": {
             "url": "https://sessionize.com/rubyconf-au-2027/",
             "endDate": "2026-12-04",
-            "daysRemaining": -10,
+            "daysRemaining": -11,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4293,7 +4539,7 @@
         "cfp": {
             "url": "https://sessionize.com/agile-france-2027/",
             "endDate": "2027-01-10",
-            "daysRemaining": 27,
+            "daysRemaining": 26,
             "status": "open"
         },
         "source": "developers.events",
@@ -4320,7 +4566,7 @@
         "cfp": {
             "url": "https://2027.pgday.paris/callforpapers/",
             "endDate": "2027-01-10",
-            "daysRemaining": 27,
+            "daysRemaining": 26,
             "status": "open"
         },
         "source": "developers.events",
@@ -4328,6 +4574,31 @@
         "subDomains": [],
         "tags": [],
         "id": "d320e4859848"
+    },
+    {
+        "name": "SREday London 2027 Q1",
+        "url": "https://sreday.com/2027-london-q1/",
+        "startDate": "2027-03-18",
+        "endDate": "2027-03-18",
+        "location": {
+            "city": "London",
+            "country": "UK",
+            "raw": "London (UK)",
+            "lat": 51.5074,
+            "lng": -0.1278
+        },
+        "online": false,
+        "cfp": {
+            "url": "https://cfp.ninja/e/sreday-2027-london-q1",
+            "endDate": "2027-02-18",
+            "daysRemaining": 65,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "devops",
+        "subDomains": [],
+        "tags": [],
+        "id": "626cb2eeb667"
     },
     {
         "name": "Umedev 2027",
@@ -4345,7 +4616,7 @@
         "cfp": {
             "url": "https://sessionize.com/umedev-2027/",
             "endDate": "2027-02-20",
-            "daysRemaining": 68,
+            "daysRemaining": 67,
             "status": "open"
         },
         "source": "developers.events",
@@ -4370,7 +4641,7 @@
         "cfp": {
             "url": "https://pretalx.com/entrypoint-2027/cfp",
             "endDate": "2026-09-20",
-            "daysRemaining": -85,
+            "daysRemaining": -86,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4395,7 +4666,7 @@
         "cfp": {
             "url": "https://tally.so/r/jaKrDY",
             "endDate": "2026-11-01",
-            "daysRemaining": -43,
+            "daysRemaining": -44,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4420,7 +4691,7 @@
         "cfp": {
             "url": "https://pretalx.com/pycascades-2027/cfp",
             "endDate": "2026-10-26",
-            "daysRemaining": -49,
+            "daysRemaining": -50,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4443,7 +4714,7 @@
         "cfp": {
             "url": "https://sessionize.com/acdau-2027-online/",
             "endDate": "2027-02-07",
-            "daysRemaining": 55,
+            "daysRemaining": 54,
             "status": "open"
         },
         "source": "developers.events",
@@ -4470,7 +4741,7 @@
         "cfp": {
             "url": "https://sessionize.com/dayofdata-rva-2027/",
             "endDate": "2027-01-15",
-            "daysRemaining": 32,
+            "daysRemaining": 31,
             "status": "open"
         },
         "source": "developers.events",
@@ -4495,7 +4766,7 @@
         "cfp": {
             "url": "https://sessionize.com/bsides-rocket-city2007/",
             "endDate": "2026-12-31",
-            "daysRemaining": 17,
+            "daysRemaining": 16,
             "status": "open"
         },
         "source": "developers.events",
@@ -4520,7 +4791,7 @@
         "cfp": {
             "url": "https://sessionize.com/social-developers-conference-2027/",
             "endDate": "2026-12-31",
-            "daysRemaining": 17,
+            "daysRemaining": 16,
             "status": "open"
         },
         "source": "developers.events",
@@ -4545,7 +4816,7 @@
         "cfp": {
             "url": "https://sessionize.com/drupalcon-orlando2027",
             "endDate": "2026-10-20",
-            "daysRemaining": -55,
+            "daysRemaining": -56,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4570,7 +4841,7 @@
         "cfp": {
             "url": "https://sessionize.com/paristestconf-2027/",
             "endDate": "2026-10-31",
-            "daysRemaining": -44,
+            "daysRemaining": -45,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4595,7 +4866,7 @@
         "cfp": {
             "url": "https://conference-hall.io/devfest-strasbourg-2027",
             "endDate": "2026-11-23",
-            "daysRemaining": -21,
+            "daysRemaining": -22,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4620,7 +4891,7 @@
         "cfp": {
             "url": "https://sessionize.com/elasticon-tour/",
             "endDate": "2026-08-31",
-            "daysRemaining": -105,
+            "daysRemaining": -106,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4645,7 +4916,7 @@
         "cfp": {
             "url": "https://reg.rf.oracle.com/flow/oracle/javaone27/cfpwelcome",
             "endDate": "2026-10-09",
-            "daysRemaining": -66,
+            "daysRemaining": -67,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4670,7 +4941,7 @@
         "cfp": {
             "url": "https://sessionize.com/printemps-agile-2027/",
             "endDate": "2026-12-01",
-            "daysRemaining": -13,
+            "daysRemaining": -14,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4697,7 +4968,7 @@
         "cfp": {
             "url": "https://sessionize.com/CypherCon2027",
             "endDate": "2027-01-09",
-            "daysRemaining": 26,
+            "daysRemaining": 25,
             "status": "open"
         },
         "source": "developers.events",
@@ -4722,7 +4993,7 @@
         "cfp": {
             "url": "https://sessionize.com/agile-niort-2027",
             "endDate": "2027-01-06",
-            "daysRemaining": 23,
+            "daysRemaining": 22,
             "status": "open"
         },
         "source": "developers.events",
@@ -4749,7 +5020,7 @@
         "cfp": {
             "url": "https://sessionize.com/web-day-2027/",
             "endDate": "2027-01-10",
-            "daysRemaining": 27,
+            "daysRemaining": 26,
             "status": "open"
         },
         "source": "developers.events",
@@ -4774,7 +5045,7 @@
         "cfp": {
             "url": "https://sessionize.com/west-michigan-m365-community-day-2026-c/",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -4799,7 +5070,7 @@
         "cfp": {
             "url": "https://sessionize.com/security-bsides-sofia-2027/",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -4824,7 +5095,7 @@
         "cfp": {
             "url": "https://sessionize.com/bsides-san-diego-2027/",
             "endDate": "2026-12-20",
-            "daysRemaining": 6,
+            "daysRemaining": 5,
             "status": "open"
         },
         "source": "developers.events",
@@ -4847,7 +5118,7 @@
         "cfp": {
             "url": "https://sessionize.com/posette2027",
             "endDate": "2027-01-03",
-            "daysRemaining": 20,
+            "daysRemaining": 19,
             "status": "open"
         },
         "source": "developers.events",
@@ -4874,7 +5145,7 @@
         "cfp": {
             "url": "https://sessionize.com/sgf-bsides/",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -4899,7 +5170,7 @@
         "cfp": {
             "url": "https://amsterdam.voxxeddays.com/#speak",
             "endDate": "2026-12-01",
-            "daysRemaining": -13,
+            "daysRemaining": -14,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4924,7 +5195,7 @@
         "cfp": {
             "url": "https://sessionize.com/OAIConference-2027/",
             "endDate": "2027-02-28",
-            "daysRemaining": 76,
+            "daysRemaining": 75,
             "status": "open"
         },
         "source": "developers.events",
@@ -4949,7 +5220,7 @@
         "cfp": {
             "url": "https://sessionize.com/dothack2027_call-for-papers/",
             "endDate": "2026-11-29",
-            "daysRemaining": -15,
+            "daysRemaining": -16,
             "status": "closed"
         },
         "source": "developers.events",
@@ -4974,7 +5245,7 @@
         "cfp": {
             "url": "https://sessionize.com/stc-squared-conference-2027/",
             "endDate": "2027-01-25",
-            "daysRemaining": 42,
+            "daysRemaining": 41,
             "status": "open"
         },
         "source": "developers.events",
@@ -5001,7 +5272,7 @@
         "cfp": {
             "url": "https://www.socallinuxexpo.org/scale/24x/cfp",
             "endDate": "2026-11-01",
-            "daysRemaining": -43,
+            "daysRemaining": -44,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5026,8 +5297,8 @@
         "cfp": {
             "url": "https://www.sunseccon.org/2027/cfp",
             "endDate": "2026-12-15",
-            "daysRemaining": 1,
-            "status": "open"
+            "daysRemaining": 0,
+            "status": "closed"
         },
         "source": "developers.events",
         "domain": "general",
@@ -5051,7 +5322,7 @@
         "cfp": {
             "url": "https://sessionize.com/planet-nix-2027/",
             "endDate": "2026-12-23",
-            "daysRemaining": 9,
+            "daysRemaining": 8,
             "status": "open"
         },
         "source": "developers.events",
@@ -5076,7 +5347,7 @@
         "cfp": {
             "url": "https://devopsdays.org/events/2027-los-angeles/propose",
             "endDate": "2026-11-01",
-            "daysRemaining": -43,
+            "daysRemaining": -44,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5103,7 +5374,7 @@
         "cfp": {
             "url": "https://pretalx.com/bsidessf-2027/cfp",
             "endDate": "2026-12-20",
-            "daysRemaining": 6,
+            "daysRemaining": 5,
             "status": "open"
         },
         "source": "developers.events",
@@ -5128,7 +5399,7 @@
         "cfp": {
             "url": "https://sessionize.com/owasp-basc-2027/",
             "endDate": "2027-01-15",
-            "daysRemaining": 32,
+            "daysRemaining": 31,
             "status": "open"
         },
         "source": "developers.events",
@@ -5153,7 +5424,7 @@
         "cfp": {
             "url": "https://sessionize.com/data-saturday-93-brisbane-2027/",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -5178,7 +5449,7 @@
         "cfp": {
             "url": "https://sessionize.com/devnexus-2027/",
             "endDate": "2026-09-22",
-            "daysRemaining": -83,
+            "daysRemaining": -84,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5203,7 +5474,7 @@
         "cfp": {
             "url": "https://sessionize.com/pshsummit27",
             "endDate": "2026-08-31",
-            "daysRemaining": -105,
+            "daysRemaining": -106,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5228,7 +5499,7 @@
         "cfp": {
             "url": "https://sessionize.com/bsidesok-2027/",
             "endDate": "2026-12-31",
-            "daysRemaining": 17,
+            "daysRemaining": 16,
             "status": "open"
         },
         "source": "developers.events",
@@ -5253,7 +5524,7 @@
         "cfp": {
             "url": "https://sessionize.com/aoma-2027",
             "endDate": "2026-10-23",
-            "daysRemaining": -52,
+            "daysRemaining": -53,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5278,7 +5549,7 @@
         "cfp": {
             "url": "https://sessionize.com/workshops-apac-microsoft-fabric-sql-conf/",
             "endDate": "2026-11-01",
-            "daysRemaining": -43,
+            "daysRemaining": -44,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5303,7 +5574,7 @@
         "cfp": {
             "url": "https://sessionize.com/ispe-nordic-quality-summit-2027/",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -5328,7 +5599,7 @@
         "cfp": {
             "url": "https://cfp.bsidesprg.cz/2027/submit/",
             "endDate": "2026-12-31",
-            "daysRemaining": 17,
+            "daysRemaining": 16,
             "status": "open"
         },
         "source": "developers.events",
@@ -5353,7 +5624,7 @@
         "cfp": {
             "url": "https://www.devoxx.fr/presenter",
             "endDate": "2027-01-10",
-            "daysRemaining": 27,
+            "daysRemaining": 26,
             "status": "open"
         },
         "source": "developers.events",
@@ -5378,7 +5649,7 @@
         "cfp": {
             "url": "https://sessionize.com/swiss-testing-day-2027/",
             "endDate": "2026-10-31",
-            "daysRemaining": -44,
+            "daysRemaining": -45,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5403,7 +5674,7 @@
         "cfp": {
             "url": "https://sessionize.com/keycloak-devday-2027/",
             "endDate": "2026-10-24",
-            "daysRemaining": -51,
+            "daysRemaining": -52,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5428,7 +5699,7 @@
         "cfp": {
             "url": "https://pretalx.com/rpll-2027/cfp",
             "endDate": "2026-10-30",
-            "daysRemaining": -45,
+            "daysRemaining": -46,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5453,7 +5724,7 @@
         "cfp": {
             "url": "https://sessionize.com/atlseccon-2027/",
             "endDate": "2027-01-01",
-            "daysRemaining": 18,
+            "daysRemaining": 17,
             "status": "open"
         },
         "source": "developers.events",
@@ -5461,6 +5732,29 @@
         "subDomains": [],
         "tags": [],
         "id": "8d1754c774f3"
+    },
+    {
+        "name": "Conf42 Infrastructure as Code 2027",
+        "url": "https://www.conf42.com/iac2027",
+        "startDate": "2027-04-08",
+        "endDate": "2027-04-08",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-iac-2027",
+            "endDate": "2027-03-11",
+            "daysRemaining": 86,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "cloud",
+        "subDomains": [],
+        "tags": [],
+        "id": "15dc46ec3be4"
     },
     {
         "name": "BSides Groningen 2027",
@@ -5478,7 +5772,7 @@
         "cfp": {
             "url": "https://sessionize.com/bsides-groningen-2027/",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -5503,7 +5797,7 @@
         "cfp": {
             "url": "https://pretalx.com/bsides-ot-uk-2027/cfp",
             "endDate": "2027-01-03",
-            "daysRemaining": 20,
+            "daysRemaining": 19,
             "status": "open"
         },
         "source": "developers.events",
@@ -5526,7 +5820,7 @@
         "cfp": {
             "url": "https://sessionize.com/devjvm-2027",
             "endDate": "2026-12-18",
-            "daysRemaining": 4,
+            "daysRemaining": 3,
             "status": "open"
         },
         "source": "developers.events",
@@ -5551,7 +5845,7 @@
         "cfp": {
             "url": "https://2027.pgdayboston.org/call-for-papers/",
             "endDate": "2027-01-15",
-            "daysRemaining": 32,
+            "daysRemaining": 31,
             "status": "open"
         },
         "source": "developers.events",
@@ -5576,7 +5870,7 @@
         "cfp": {
             "url": "https://sessionize.com/melbourne-data-saturday-2027/",
             "endDate": "2027-01-30",
-            "daysRemaining": 47,
+            "daysRemaining": 46,
             "status": "open"
         },
         "source": "developers.events",
@@ -5601,7 +5895,7 @@
         "cfp": {
             "url": "https://sessionize.com/global-azure-portugal-2027/",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -5628,7 +5922,7 @@
         "cfp": {
             "url": "https://www.usenix.org/conference/srecon27americas/call-for-participation",
             "endDate": "2026-11-19",
-            "daysRemaining": -25,
+            "daysRemaining": -26,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5653,7 +5947,7 @@
         "cfp": {
             "url": "https://sessionize.com/dxday-2027-AI-edition/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5678,7 +5972,7 @@
         "cfp": {
             "url": "https://sessionize.com/hpsf-conference-2027/",
             "endDate": "2027-01-17",
-            "daysRemaining": 34,
+            "daysRemaining": 33,
             "status": "open"
         },
         "source": "developers.events",
@@ -5703,7 +5997,7 @@
         "cfp": {
             "url": "https://sessionize.com/analytics-and-data-summit-2027",
             "endDate": "2026-11-07",
-            "daysRemaining": -37,
+            "daysRemaining": -38,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5728,7 +6022,7 @@
         "cfp": {
             "url": "https://ocxconf.org/call-for-proposals/",
             "endDate": "2026-12-06",
-            "daysRemaining": -8,
+            "daysRemaining": -9,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5753,7 +6047,7 @@
         "cfp": {
             "url": "https://sessionize.com/transform-together-2027/",
             "endDate": "2026-11-01",
-            "daysRemaining": -43,
+            "daysRemaining": -44,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5778,7 +6072,7 @@
         "cfp": {
             "url": "https://rayentech.github.io/TrustSecAI2027/",
             "endDate": "2026-11-27",
-            "daysRemaining": -17,
+            "daysRemaining": -18,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5803,7 +6097,7 @@
         "cfp": {
             "url": "https://2027.pgconf.de/call-for-papers/",
             "endDate": "2027-01-11",
-            "daysRemaining": 28,
+            "daysRemaining": 27,
             "status": "open"
         },
         "source": "developers.events",
@@ -5828,7 +6122,7 @@
         "cfp": {
             "url": "https://sessionize.com/southwest-food-security-and-technology-s/",
             "endDate": "2027-01-15",
-            "daysRemaining": 32,
+            "daysRemaining": 31,
             "status": "open"
         },
         "source": "developers.events",
@@ -5853,7 +6147,7 @@
         "cfp": {
             "url": "https://sessionize.com/memsummit2027",
             "endDate": "2026-10-31",
-            "daysRemaining": -44,
+            "daysRemaining": -45,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5878,7 +6172,7 @@
         "cfp": {
             "url": "https://sessionize.com/devopsdays-zurich-2027/",
             "endDate": "2026-12-31",
-            "daysRemaining": 17,
+            "daysRemaining": 16,
             "status": "open"
         },
         "source": "developers.events",
@@ -5903,7 +6197,7 @@
         "cfp": {
             "url": "https://sessionize.com/span-cyber-security-arena-2027/",
             "endDate": "2027-02-14",
-            "daysRemaining": 62,
+            "daysRemaining": 61,
             "status": "open"
         },
         "source": "developers.events",
@@ -5928,7 +6222,7 @@
         "cfp": {
             "url": "https://dvgr27.cfp.dev/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5953,7 +6247,7 @@
         "cfp": {
             "url": "https://www.cfp.net",
             "endDate": "2026-10-15",
-            "daysRemaining": -60,
+            "daysRemaining": -61,
             "status": "closed"
         },
         "source": "developers.events",
@@ -5978,7 +6272,7 @@
         "cfp": {
             "url": "https://sessionize.com/seaql-2027/",
             "endDate": "2026-12-01",
-            "daysRemaining": -13,
+            "daysRemaining": -14,
             "status": "closed"
         },
         "source": "developers.events",
@@ -6001,7 +6295,7 @@
         "cfp": {
             "url": "https://neo4j.com/nodes-ai/",
             "endDate": "2026-12-19",
-            "daysRemaining": 5,
+            "daysRemaining": 4,
             "status": "open"
         },
         "source": "developers.events",
@@ -6026,7 +6320,7 @@
         "cfp": {
             "url": "https://sessionize.com/sugcon-europe-2027",
             "endDate": "2026-12-20",
-            "daysRemaining": 6,
+            "daysRemaining": 5,
             "status": "open"
         },
         "source": "developers.events",
@@ -6051,7 +6345,7 @@
         "cfp": {
             "url": "https://gitnation.com/events/react-summit-asia/cfp",
             "endDate": "2027-01-04",
-            "daysRemaining": 21,
+            "daysRemaining": 20,
             "status": "open"
         },
         "source": "developers.events",
@@ -6078,7 +6372,7 @@
         "cfp": {
             "url": "https://gitnation.com/events/ai-coding-summit-singapore-2027/cfp",
             "endDate": "2027-01-12",
-            "daysRemaining": 29,
+            "daysRemaining": 28,
             "status": "open"
         },
         "source": "developers.events",
@@ -6103,7 +6397,7 @@
         "cfp": {
             "url": "https://sessionize.com/n27cl",
             "endDate": "2027-01-24",
-            "daysRemaining": 41,
+            "daysRemaining": 40,
             "status": "open"
         },
         "source": "developers.events",
@@ -6111,6 +6405,31 @@
         "subDomains": [],
         "tags": [],
         "id": "01d26fdd45fb"
+    },
+    {
+        "name": "PLATFORMday San Francisco 2027 Q2",
+        "url": "https://platformday.com/2027-san-francisco-q2/",
+        "startDate": "2027-04-15",
+        "endDate": "2027-04-15",
+        "location": {
+            "city": "San Francisco, CA",
+            "country": "USA",
+            "raw": "San Francisco, CA (USA)",
+            "lat": 37.7749,
+            "lng": -122.4194
+        },
+        "online": false,
+        "cfp": {
+            "url": "https://cfp.ninja/e/platformday-2027-san-francisco-q2",
+            "endDate": "2027-03-18",
+            "daysRemaining": 93,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "3ca472f8649f"
     },
     {
         "name": "Digital Crafts Day 2027",
@@ -6128,7 +6447,7 @@
         "cfp": {
             "url": "https://sessionize.com/digital-crafts-day-2027/",
             "endDate": "2026-10-31",
-            "daysRemaining": -44,
+            "daysRemaining": -45,
             "status": "closed"
         },
         "source": "developers.events",
@@ -6136,6 +6455,31 @@
         "subDomains": [],
         "tags": [],
         "id": "05e3c47f14bd"
+    },
+    {
+        "name": "SREday San Francisco 2027 Q2",
+        "url": "https://sreday.com/2027-san-francisco-q2/",
+        "startDate": "2027-04-16",
+        "endDate": "2027-04-16",
+        "location": {
+            "city": "San Francisco, CA",
+            "country": "USA",
+            "raw": "San Francisco, CA (USA)",
+            "lat": 37.7749,
+            "lng": -122.4194
+        },
+        "online": false,
+        "cfp": {
+            "url": "https://cfp.ninja/e/sreday-2027-san-francisco-q2",
+            "endDate": "2027-03-19",
+            "daysRemaining": 94,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "devops",
+        "subDomains": [],
+        "tags": [],
+        "id": "d2e6db31ae80"
     },
     {
         "name": "PyTexas 2027",
@@ -6153,7 +6497,7 @@
         "cfp": {
             "url": "https://pretalx.com/pytexas-2027/cfp",
             "endDate": "2026-12-11",
-            "daysRemaining": -3,
+            "daysRemaining": -4,
             "status": "closed"
         },
         "source": "developers.events",
@@ -6176,7 +6520,7 @@
         "cfp": {
             "url": "https://cz.pycon.org/2027/cfp/",
             "endDate": "2027-01-17",
-            "daysRemaining": 34,
+            "daysRemaining": 33,
             "status": "open"
         },
         "source": "developers.events",
@@ -6201,7 +6545,7 @@
         "cfp": {
             "url": "https://sessionize.com/orlando-code-camp-2027",
             "endDate": "2027-02-28",
-            "daysRemaining": 76,
+            "daysRemaining": 75,
             "status": "open"
         },
         "source": "developers.events",
@@ -6224,7 +6568,7 @@
         "cfp": {
             "url": "https://bilgi711.wixforms.com/f/7479128754174821378",
             "endDate": "2026-10-31",
-            "daysRemaining": -44,
+            "daysRemaining": -45,
             "status": "closed"
         },
         "source": "developers.events",
@@ -6251,7 +6595,7 @@
         "cfp": {
             "url": "https://sessionize.com/directions-north-america-2027/",
             "endDate": "2027-01-01",
-            "daysRemaining": 18,
+            "daysRemaining": 17,
             "status": "open"
         },
         "source": "developers.events",
@@ -6276,7 +6620,7 @@
         "cfp": {
             "url": "https://www.arcofai.com/cfp",
             "endDate": "2026-12-18",
-            "daysRemaining": 4,
+            "daysRemaining": 3,
             "status": "open"
         },
         "source": "developers.events",
@@ -6301,7 +6645,7 @@
         "cfp": {
             "url": "https://foss-north.se/events/2027/callforpapers/",
             "endDate": "2027-02-15",
-            "daysRemaining": 63,
+            "daysRemaining": 62,
             "status": "open"
         },
         "source": "developers.events",
@@ -6326,7 +6670,7 @@
         "cfp": {
             "url": "https://talks.devopsdays.org/devopsdays-atlanta-2027/cfp",
             "endDate": "2027-01-19",
-            "daysRemaining": 36,
+            "daysRemaining": 35,
             "status": "open"
         },
         "source": "developers.events",
@@ -6353,7 +6697,7 @@
         "cfp": {
             "url": "https://pretalx.com/pyconde-2027/cfp",
             "endDate": "2026-12-20",
-            "daysRemaining": 6,
+            "daysRemaining": 5,
             "status": "open"
         },
         "source": "developers.events",
@@ -6378,7 +6722,7 @@
         "cfp": {
             "url": "https://sessionize.com/kotlinconf-2027",
             "endDate": "2026-11-27",
-            "daysRemaining": -17,
+            "daysRemaining": -18,
             "status": "closed"
         },
         "source": "developers.events",
@@ -6403,7 +6747,7 @@
         "cfp": {
             "url": "https://postgresconf.org/conferences/2027/program/proposals/new",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -6430,7 +6774,7 @@
         "cfp": {
             "url": "https://sessionize.com/cityai2027/",
             "endDate": "2026-12-31",
-            "daysRemaining": 17,
+            "daysRemaining": 16,
             "status": "open"
         },
         "source": "developers.events",
@@ -6455,7 +6799,7 @@
         "cfp": {
             "url": "https://sessionize.com/cityai2027/",
             "endDate": "2027-01-15",
-            "daysRemaining": 32,
+            "daysRemaining": 31,
             "status": "open"
         },
         "source": "developers.events",
@@ -6480,7 +6824,7 @@
         "cfp": {
             "url": "https://sessionize.com/genesys-ai/",
             "endDate": "2027-03-31",
-            "daysRemaining": 107,
+            "daysRemaining": 106,
             "status": "open"
         },
         "source": "developers.events",
@@ -6505,8 +6849,8 @@
         "cfp": {
             "url": "https://sessionize.com/elixirconf-eu-2027/",
             "endDate": "2026-12-15",
-            "daysRemaining": 1,
-            "status": "open"
+            "daysRemaining": 0,
+            "status": "closed"
         },
         "source": "developers.events",
         "domain": "general",
@@ -6530,7 +6874,7 @@
         "cfp": {
             "url": "https://sessionize.com/women-in-tech-malaga-conference-2027/",
             "endDate": "2026-12-31",
-            "daysRemaining": 17,
+            "daysRemaining": 16,
             "status": "open"
         },
         "source": "developers.events",
@@ -6555,7 +6899,7 @@
         "cfp": {
             "url": "https://sessionize.com/mixit-2027",
             "endDate": "2027-01-23",
-            "daysRemaining": 40,
+            "daysRemaining": 39,
             "status": "open"
         },
         "source": "developers.events",
@@ -6578,7 +6922,7 @@
         "cfp": {
             "url": "https://sessionize.com/gophercamp27/",
             "endDate": "2027-02-28",
-            "daysRemaining": 76,
+            "daysRemaining": 75,
             "status": "open"
         },
         "source": "developers.events",
@@ -6586,6 +6930,29 @@
         "subDomains": [],
         "tags": [],
         "id": "b3f7431bd9a5"
+    },
+    {
+        "name": "Conf42 Tokenomics 2027",
+        "url": "https://www.conf42.com/tokenomics2027",
+        "startDate": "2027-04-22",
+        "endDate": "2027-04-22",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-tokenomics-2027",
+            "endDate": "2027-03-25",
+            "daysRemaining": 100,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "1dc6ca3cdc62"
     },
     {
         "name": "LinuxFest Northwest 2027",
@@ -6603,7 +6970,7 @@
         "cfp": {
             "url": "https://sessionize.com/linuxfest-northwest-2027/",
             "endDate": "2027-01-15",
-            "daysRemaining": 32,
+            "daysRemaining": 31,
             "status": "open"
         },
         "source": "developers.events",
@@ -6628,7 +6995,7 @@
         "cfp": {
             "url": "https://kcdtexas.org/2027/cfp/",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -6653,7 +7020,7 @@
         "cfp": {
             "url": "https://pretalx.com/bsidescharm2027/submit/",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -6678,7 +7045,7 @@
         "cfp": {
             "url": "https://pretalx.com/bsidescharm2027/cfp",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -6703,7 +7070,7 @@
         "cfp": {
             "url": "https://stareast.techwell.com/speak-stareast",
             "endDate": "2026-09-06",
-            "daysRemaining": -99,
+            "daysRemaining": -100,
             "status": "closed"
         },
         "source": "developers.events",
@@ -6728,7 +7095,7 @@
         "cfp": {
             "url": "https://sessionize.com/jcon-europe-2027",
             "endDate": "2026-10-30",
-            "daysRemaining": -45,
+            "daysRemaining": -46,
             "status": "closed"
         },
         "source": "developers.events",
@@ -6753,7 +7120,7 @@
         "cfp": {
             "url": "https://sessionize.com/tokioconf-2027/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -6778,7 +7145,7 @@
         "cfp": {
             "url": "https://cfp.phptek.io",
             "endDate": "2026-10-31",
-            "daysRemaining": -44,
+            "daysRemaining": -45,
             "status": "closed"
         },
         "source": "developers.events",
@@ -6805,7 +7172,7 @@
         "cfp": {
             "url": "https://developersummit.com/cfp",
             "endDate": "2026-09-30",
-            "daysRemaining": -75,
+            "daysRemaining": -76,
             "status": "closed"
         },
         "source": "developers.events",
@@ -6830,7 +7197,7 @@
         "cfp": {
             "url": "https://pretalx.com/publicit27/cfp",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -6855,7 +7222,7 @@
         "cfp": {
             "url": "https://devopsdays.org/events/2027-raleigh/propose/",
             "endDate": "2027-01-01",
-            "daysRemaining": 18,
+            "daysRemaining": 17,
             "status": "open"
         },
         "source": "developers.events",
@@ -6882,7 +7249,7 @@
         "cfp": {
             "url": "https://pretalx.com/grafanacon-2027/cfp",
             "endDate": "2027-01-11",
-            "daysRemaining": 28,
+            "daysRemaining": 27,
             "status": "open"
         },
         "source": "developers.events",
@@ -6907,7 +7274,7 @@
         "cfp": {
             "url": "https://sessionize.com/spring-io-2027/",
             "endDate": "2027-02-05",
-            "daysRemaining": 53,
+            "daysRemaining": 52,
             "status": "open"
         },
         "source": "developers.events",
@@ -6930,7 +7297,7 @@
         "cfp": {
             "url": "https://pycon.lt/2027/cfp",
             "endDate": "2027-01-13",
-            "daysRemaining": 30,
+            "daysRemaining": 29,
             "status": "open"
         },
         "source": "developers.events",
@@ -6955,7 +7322,7 @@
         "cfp": {
             "url": "https://sessionize.com/agntcon-mcpcon-north-america-2027/",
             "endDate": "2027-01-18",
-            "daysRemaining": 35,
+            "daysRemaining": 34,
             "status": "open"
         },
         "source": "developers.events",
@@ -6980,7 +7347,7 @@
         "cfp": {
             "url": "https://sessionize.com/east-of-england-summit-2027/",
             "endDate": "2027-01-14",
-            "daysRemaining": 31,
+            "daysRemaining": 30,
             "status": "open"
         },
         "source": "developers.events",
@@ -7005,7 +7372,7 @@
         "cfp": {
             "url": "https://sessionize.com/minutecon",
             "endDate": "2027-01-15",
-            "daysRemaining": 32,
+            "daysRemaining": 31,
             "status": "open"
         },
         "source": "developers.events",
@@ -7030,7 +7397,7 @@
         "cfp": {
             "url": "https://mobilemakers.fr/cfp",
             "endDate": "2027-01-18",
-            "daysRemaining": 35,
+            "daysRemaining": 34,
             "status": "open"
         },
         "source": "developers.events",
@@ -7057,7 +7424,7 @@
         "cfp": {
             "url": "https://sessionize.com/bcc2027/",
             "endDate": "2027-03-31",
-            "daysRemaining": 107,
+            "daysRemaining": 106,
             "status": "open"
         },
         "source": "developers.events",
@@ -7082,7 +7449,7 @@
         "cfp": {
             "url": "https://pretalx.com/wtd-portland-2027/cfp",
             "endDate": "2027-01-18",
-            "daysRemaining": 35,
+            "daysRemaining": 34,
             "status": "open"
         },
         "source": "developers.events",
@@ -7105,7 +7472,7 @@
         "cfp": {
             "url": "https://sessionize.com/m365-summit-03-05-april-2027/",
             "endDate": "2026-12-05",
-            "daysRemaining": -9,
+            "daysRemaining": -10,
             "status": "closed"
         },
         "source": "developers.events",
@@ -7128,7 +7495,7 @@
         "cfp": {
             "url": "https://sessionize.com/tech-tactics-in-education-spring-2027",
             "endDate": "2027-02-19",
-            "daysRemaining": 67,
+            "daysRemaining": 66,
             "status": "open"
         },
         "source": "developers.events",
@@ -7153,7 +7520,7 @@
         "cfp": {
             "url": "https://sessionize.com/innovate-qa-2027/",
             "endDate": "2027-02-17",
-            "daysRemaining": 65,
+            "daysRemaining": 64,
             "status": "open"
         },
         "source": "developers.events",
@@ -7178,7 +7545,7 @@
         "cfp": {
             "url": "https://pretalx.com/widsps2027/cfp",
             "endDate": "2027-01-18",
-            "daysRemaining": 35,
+            "daysRemaining": 34,
             "status": "open"
         },
         "source": "developers.events",
@@ -7203,7 +7570,7 @@
         "cfp": {
             "url": "https://pretalx.com/pivotcon27/cfp",
             "endDate": "2027-02-05",
-            "daysRemaining": 53,
+            "daysRemaining": 52,
             "status": "open"
         },
         "source": "developers.events",
@@ -7228,7 +7595,7 @@
         "cfp": {
             "url": "https://sessionize.com/bsidesslc-2027/",
             "endDate": "2027-02-05",
-            "daysRemaining": 53,
+            "daysRemaining": 52,
             "status": "open"
         },
         "source": "developers.events",
@@ -7251,7 +7618,7 @@
         "cfp": {
             "url": "https://sessionize.com/bsides-porto-2027/",
             "endDate": "2027-02-28",
-            "daysRemaining": 76,
+            "daysRemaining": 75,
             "status": "open"
         },
         "source": "developers.events",
@@ -7276,7 +7643,7 @@
         "cfp": {
             "url": "https://sessionize.com/secretcon-5-2027/",
             "endDate": "2027-04-03",
-            "daysRemaining": 110,
+            "daysRemaining": 109,
             "status": "open"
         },
         "source": "developers.events",
@@ -7301,7 +7668,7 @@
         "cfp": {
             "url": "https://sessionize.com/connect-2027/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -7326,7 +7693,7 @@
         "cfp": {
             "url": "https://sqlday.pl/en/",
             "endDate": "2026-12-31",
-            "daysRemaining": 17,
+            "daysRemaining": 16,
             "status": "open"
         },
         "source": "developers.events",
@@ -7351,7 +7718,7 @@
         "cfp": {
             "url": "https://www.pgevents.ca/events/pgconfdev2027/callforpapers/new/",
             "endDate": "2027-01-12",
-            "daysRemaining": 29,
+            "daysRemaining": 28,
             "status": "open"
         },
         "source": "developers.events",
@@ -7376,7 +7743,7 @@
         "cfp": {
             "url": "https://sessionize.com/percona-live-BayArea-2027/",
             "endDate": "2027-03-05",
-            "daysRemaining": 81,
+            "daysRemaining": 80,
             "status": "open"
         },
         "source": "developers.events",
@@ -7401,7 +7768,7 @@
         "cfp": {
             "url": "https://sessionize.com/agl-all-member-meeting-japan-2027/",
             "endDate": "2027-03-21",
-            "daysRemaining": 97,
+            "daysRemaining": 96,
             "status": "open"
         },
         "source": "developers.events",
@@ -7426,7 +7793,7 @@
         "cfp": {
             "url": "https://sessionize.com/codemotion-madrid-2027/",
             "endDate": "2027-01-17",
-            "daysRemaining": 34,
+            "daysRemaining": 33,
             "status": "open"
         },
         "source": "developers.events",
@@ -7451,7 +7818,7 @@
         "cfp": {
             "url": "https://pretalx.com/pycon-us-2027/cfp",
             "endDate": "2026-12-19",
-            "daysRemaining": 5,
+            "daysRemaining": 4,
             "status": "open"
         },
         "source": "developers.events",
@@ -7476,7 +7843,7 @@
         "cfp": {
             "url": "https://cfp.geecon.org/",
             "endDate": "2027-01-29",
-            "daysRemaining": 46,
+            "daysRemaining": 45,
             "status": "open"
         },
         "source": "developers.events",
@@ -7501,7 +7868,7 @@
         "cfp": {
             "url": "https://sessionize.com/phpday-2027",
             "endDate": "2026-12-13",
-            "daysRemaining": -1,
+            "daysRemaining": -2,
             "status": "closed"
         },
         "source": "developers.events",
@@ -7526,7 +7893,7 @@
         "cfp": {
             "url": "https://sessionize.com/datagrillen-2027/",
             "endDate": "2026-12-20",
-            "daysRemaining": 6,
+            "daysRemaining": 5,
             "status": "open"
         },
         "source": "developers.events",
@@ -7551,7 +7918,7 @@
         "cfp": {
             "url": "https://pretalx.com/open-data-hub-day-2027/cfp",
             "endDate": "2027-02-08",
-            "daysRemaining": 56,
+            "daysRemaining": 55,
             "status": "open"
         },
         "source": "developers.events",
@@ -7559,6 +7926,54 @@
         "subDomains": [],
         "tags": [],
         "id": "20dfcf5219b0"
+    },
+    {
+        "name": "PLATFORMday London 2027 Q2",
+        "url": "https://platformday.com/2027-london-q2/",
+        "startDate": "2027-05-13",
+        "endDate": "2027-05-13",
+        "location": {
+            "city": "London",
+            "country": "UK",
+            "raw": "London (UK)",
+            "lat": 51.5074,
+            "lng": -0.1278
+        },
+        "online": false,
+        "cfp": {
+            "url": "https://cfp.ninja/e/platformday-2027-london-q2",
+            "endDate": "2027-04-15",
+            "daysRemaining": 121,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "6c9ca9ed3401"
+    },
+    {
+        "name": "Conf42 Agent DLC 2027",
+        "url": "https://www.conf42.com/agentdlc2027",
+        "startDate": "2027-05-13",
+        "endDate": "2027-05-13",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-agentdlc-2027",
+            "endDate": "2027-04-15",
+            "daysRemaining": 121,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "d9e4beb80dc8"
     },
     {
         "name": "Day of Data 2027",
@@ -7576,7 +7991,7 @@
         "cfp": {
             "url": "https://sessionize.com/day-of-data-jacksonville-2027/",
             "endDate": "2027-03-31",
-            "daysRemaining": 107,
+            "daysRemaining": 106,
             "status": "open"
         },
         "source": "developers.events",
@@ -7601,7 +8016,7 @@
         "cfp": {
             "url": "https://sessionize.com/les-rencontres-du-pmi-2027/",
             "endDate": "2027-01-25",
-            "daysRemaining": 42,
+            "daysRemaining": 41,
             "status": "open"
         },
         "source": "developers.events",
@@ -7626,7 +8041,7 @@
         "cfp": {
             "url": "https://sessionize.com/replay-2027/",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -7651,7 +8066,7 @@
         "cfp": {
             "url": "https://talks.devopsdays.org/devopsdays-baltimore-2027/cfp",
             "endDate": "2027-02-05",
-            "daysRemaining": 53,
+            "daysRemaining": 52,
             "status": "open"
         },
         "source": "developers.events",
@@ -7678,7 +8093,7 @@
         "cfp": {
             "url": "https://sessionize.com/experts-live-uk-2027-in-london/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -7701,7 +8116,7 @@
         "cfp": {
             "url": "https://sessionize.com/ba-beyond-27/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -7726,7 +8141,7 @@
         "cfp": {
             "url": "https://sessionize.com/ba-beyond-27/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -7751,7 +8166,7 @@
         "cfp": {
             "url": "https://sessionize.com/platmosphere-chapter-2027-beyond-the-loop/",
             "endDate": "2027-01-24",
-            "daysRemaining": 41,
+            "daysRemaining": 40,
             "status": "open"
         },
         "source": "developers.events",
@@ -7776,7 +8191,7 @@
         "cfp": {
             "url": "https://jprime.io/cfp",
             "endDate": "2027-02-15",
-            "daysRemaining": 63,
+            "daysRemaining": 62,
             "status": "open"
         },
         "source": "developers.events",
@@ -7801,7 +8216,7 @@
         "cfp": {
             "url": "https://sessionize.com/data-point-prague-2027/",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -7826,7 +8241,7 @@
         "cfp": {
             "url": "https://sessionize.com/devopsdays-nashville-2027/",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -7851,7 +8266,7 @@
         "cfp": {
             "url": "https://sessionize.com/ba-beyond-27/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -7876,7 +8291,7 @@
         "cfp": {
             "url": "https://sessionize.com/workplace-ninjas-norway-2027/",
             "endDate": "2027-01-08",
-            "daysRemaining": 25,
+            "daysRemaining": 24,
             "status": "open"
         },
         "source": "developers.events",
@@ -7901,7 +8316,7 @@
         "cfp": {
             "url": "https://sessionize.com/aashe-canada-forum-2027/",
             "endDate": "2027-01-29",
-            "daysRemaining": 46,
+            "daysRemaining": 45,
             "status": "open"
         },
         "source": "developers.events",
@@ -7926,7 +8341,7 @@
         "cfp": {
             "url": "https://gitnation.com/events/ai-coding-summit-amsterdam-2027/cfp",
             "endDate": "2027-03-01",
-            "daysRemaining": 77,
+            "daysRemaining": 76,
             "status": "open"
         },
         "source": "developers.events",
@@ -7951,7 +8366,7 @@
         "cfp": {
             "url": "https://gitnation.com/events/techlead-conf-amsterdam-2027-adopting-ai-in-orgs/cfp",
             "endDate": "2027-03-20",
-            "daysRemaining": 96,
+            "daysRemaining": 95,
             "status": "open"
         },
         "source": "developers.events",
@@ -7976,7 +8391,7 @@
         "cfp": {
             "url": "https://sessionize.com/milan0day-27/",
             "endDate": "2027-05-20",
-            "daysRemaining": 157,
+            "daysRemaining": 156,
             "status": "open"
         },
         "source": "developers.events",
@@ -7999,7 +8414,7 @@
         "cfp": {
             "url": "https://sessionize.com/ba-beyond-27/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -8024,7 +8439,7 @@
         "cfp": {
             "url": "https://sessionize.com/data-conference-switzerland-2027",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -8049,7 +8464,7 @@
         "cfp": {
             "url": "https://cfp.offensivecon.org",
             "endDate": "2027-03-01",
-            "daysRemaining": 77,
+            "daysRemaining": 76,
             "status": "open"
         },
         "source": "developers.events",
@@ -8074,7 +8489,7 @@
         "cfp": {
             "url": "https://sessionize.com/ba-beyond-27/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -8099,7 +8514,7 @@
         "cfp": {
             "url": "https://sessionize.com/rustweek-2027/",
             "endDate": "2027-01-10",
-            "daysRemaining": 27,
+            "daysRemaining": 26,
             "status": "open"
         },
         "source": "developers.events",
@@ -8122,7 +8537,7 @@
         "cfp": {
             "url": "https://sessionize.com/makeit-ai-jcon-2027",
             "endDate": "2027-01-22",
-            "daysRemaining": 39,
+            "daysRemaining": 38,
             "status": "open"
         },
         "source": "developers.events",
@@ -8147,7 +8562,7 @@
         "cfp": {
             "url": "https://sessionize.com/planview-connect-2027",
             "endDate": "2027-03-24",
-            "daysRemaining": 100,
+            "daysRemaining": 99,
             "status": "open"
         },
         "source": "developers.events",
@@ -8170,7 +8585,7 @@
         "cfp": {
             "url": "https://sessionize.com/jnation-2027/",
             "endDate": "2027-01-08",
-            "daysRemaining": 25,
+            "daysRemaining": 24,
             "status": "open"
         },
         "source": "developers.events",
@@ -8195,7 +8610,7 @@
         "cfp": {
             "url": "https://devopsdays-geneva.ch/cfp_submit.php",
             "endDate": "2027-02-07",
-            "daysRemaining": 55,
+            "daysRemaining": 54,
             "status": "open"
         },
         "source": "developers.events",
@@ -8222,7 +8637,7 @@
         "cfp": {
             "url": "https://sessionize.com/web-rebels-2027",
             "endDate": "2026-10-03",
-            "daysRemaining": -72,
+            "daysRemaining": -73,
             "status": "closed"
         },
         "source": "developers.events",
@@ -8247,7 +8662,7 @@
         "cfp": {
             "url": "https://sessionize.com/ba-beyond-27/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -8272,7 +8687,7 @@
         "cfp": {
             "url": "https://pretalx.com/ow2con-2027/cfp",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -8297,7 +8712,7 @@
         "cfp": {
             "url": "https://www.linkedin.com/company/923725",
             "endDate": "2026-10-01",
-            "daysRemaining": -74,
+            "daysRemaining": -75,
             "status": "closed"
         },
         "source": "developers.events",
@@ -8322,7 +8737,7 @@
         "cfp": {
             "url": "https://sessionize.com/euctech-denmark-conference-2027/",
             "endDate": "2026-12-01",
-            "daysRemaining": -13,
+            "daysRemaining": -14,
             "status": "closed"
         },
         "source": "developers.events",
@@ -8347,7 +8762,7 @@
         "cfp": {
             "url": "https://www.dotsoftwarefactory.com/callforpapers",
             "endDate": "2027-01-29",
-            "daysRemaining": 46,
+            "daysRemaining": 45,
             "status": "open"
         },
         "source": "developers.events",
@@ -8355,6 +8770,32 @@
         "subDomains": [],
         "tags": [],
         "id": "0510969022be"
+    },
+    {
+        "name": "Conf42 Database DevOps 2027",
+        "url": "https://www.conf42.com/dbd2027",
+        "startDate": "2027-05-27",
+        "endDate": "2027-05-27",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-dbd-2027",
+            "endDate": "2027-04-29",
+            "daysRemaining": 135,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "software",
+        "subDomains": [
+            "data",
+            "devops"
+        ],
+        "tags": [],
+        "id": "40809906ce80"
     },
     {
         "name": "BA & Beyond Europe Mechelen 2027",
@@ -8372,7 +8813,7 @@
         "cfp": {
             "url": "https://sessionize.com/ba-beyond-27/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -8397,7 +8838,7 @@
         "cfp": {
             "url": "https://sessionize.com/devsum-2027/",
             "endDate": "2026-12-08",
-            "daysRemaining": -6,
+            "daysRemaining": -7,
             "status": "closed"
         },
         "source": "developers.events",
@@ -8422,7 +8863,7 @@
         "cfp": {
             "url": "https://conference-hall.io/ng-baguette-conf-2027",
             "endDate": "2027-01-29",
-            "daysRemaining": 46,
+            "daysRemaining": 45,
             "status": "open"
         },
         "source": "developers.events",
@@ -8447,7 +8888,7 @@
         "cfp": {
             "url": "https://sessionize.com/aardling27/",
             "endDate": "2027-01-17",
-            "daysRemaining": 34,
+            "daysRemaining": 33,
             "status": "open"
         },
         "source": "developers.events",
@@ -8472,7 +8913,7 @@
         "cfp": {
             "url": "https://sessionize.com/cloudland-2027/",
             "endDate": "2027-03-17",
-            "daysRemaining": 93,
+            "daysRemaining": 92,
             "status": "open"
         },
         "source": "developers.events",
@@ -8499,7 +8940,7 @@
         "cfp": {
             "url": "https://pretalx.com/ossfe2027/cfp",
             "endDate": "2026-11-11",
-            "daysRemaining": -33,
+            "daysRemaining": -34,
             "status": "closed"
         },
         "source": "developers.events",
@@ -8522,7 +8963,7 @@
         "cfp": {
             "url": "https://sessionize.com/ai-copilot-summit-01-02-juni-2027",
             "endDate": "2026-12-21",
-            "daysRemaining": 7,
+            "daysRemaining": 6,
             "status": "open"
         },
         "source": "developers.events",
@@ -8545,7 +8986,7 @@
         "cfp": {
             "url": "https://sessionize.com/ntd-2027/",
             "endDate": "2026-12-31",
-            "daysRemaining": 17,
+            "daysRemaining": 16,
             "status": "open"
         },
         "source": "developers.events",
@@ -8570,7 +9011,7 @@
         "cfp": {
             "url": "https://sessionize.com/euctech-2027/",
             "endDate": "2027-05-14",
-            "daysRemaining": 151,
+            "daysRemaining": 150,
             "status": "open"
         },
         "source": "developers.events",
@@ -8593,7 +9034,7 @@
         "cfp": {
             "url": "https://craft-conf.com/2027/join-as-a-speaker/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -8601,6 +9042,31 @@
         "subDomains": [],
         "tags": [],
         "id": "7fd707201ea4"
+    },
+    {
+        "name": "Cloud Native Days France 2027",
+        "url": "https://www.cloudnativedays.fr/",
+        "startDate": "2027-06-03",
+        "endDate": "2027-06-03",
+        "location": {
+            "city": "Paris",
+            "country": "France",
+            "raw": "Paris (France)",
+            "lat": 48.8566,
+            "lng": 2.3522
+        },
+        "online": false,
+        "cfp": {
+            "url": "https://cloudnativedays.fr/cfp",
+            "endDate": "2027-01-21",
+            "daysRemaining": 37,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "cloud",
+        "subDomains": [],
+        "tags": [],
+        "id": "830eda8e8ad5"
     },
     {
         "name": "BSides Kristiansand 2027",
@@ -8618,7 +9084,7 @@
         "cfp": {
             "url": "https://sessionize.com/bsides-kristiansand-2027/",
             "endDate": "2027-01-03",
-            "daysRemaining": 20,
+            "daysRemaining": 19,
             "status": "open"
         },
         "source": "developers.events",
@@ -8643,7 +9109,7 @@
         "cfp": {
             "url": "https://aiconusa.techwell.com/speak-ai-con-usa",
             "endDate": "2026-10-18",
-            "daysRemaining": -57,
+            "daysRemaining": -58,
             "status": "closed"
         },
         "source": "developers.events",
@@ -8668,7 +9134,7 @@
         "cfp": {
             "url": "https://sessionize.com/codegarden-2027/",
             "endDate": "2027-02-08",
-            "daysRemaining": 56,
+            "daysRemaining": 55,
             "status": "open"
         },
         "source": "developers.events",
@@ -8693,7 +9159,7 @@
         "cfp": {
             "url": "https://sessionize.com/21st-silicon-saxony-days/",
             "endDate": "2026-12-13",
-            "daysRemaining": -1,
+            "daysRemaining": -2,
             "status": "closed"
         },
         "source": "developers.events",
@@ -8718,7 +9184,7 @@
         "cfp": {
             "url": "https://sessionize.com/universityfuture-festival-2027-arts/",
             "endDate": "2027-01-11",
-            "daysRemaining": 28,
+            "daysRemaining": 27,
             "status": "open"
         },
         "source": "developers.events",
@@ -8726,6 +9192,31 @@
         "subDomains": [],
         "tags": [],
         "id": "98678c6a43e8"
+    },
+    {
+        "name": "SREday Katowice 2027 Q2",
+        "url": "https://sreday.com/2027-katowice-q2/",
+        "startDate": "2027-06-09",
+        "endDate": "2027-06-09",
+        "location": {
+            "city": "Katowice",
+            "country": "Poland",
+            "raw": "Katowice (Poland)",
+            "lat": 51.9194,
+            "lng": 19.1451
+        },
+        "online": false,
+        "cfp": {
+            "url": "https://cfp.ninja/e/sreday-2027-katowice-q2",
+            "endDate": "2027-03-09",
+            "daysRemaining": 84,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "devops",
+        "subDomains": [],
+        "tags": [],
+        "id": "466448d3225a"
     },
     {
         "name": "AI in Production",
@@ -8743,7 +9234,7 @@
         "cfp": {
             "url": "https://ai-in-production.jumpingrivers.com/#abstracts",
             "endDate": "2027-01-29",
-            "daysRemaining": 46,
+            "daysRemaining": 45,
             "status": "open"
         },
         "source": "developers.events",
@@ -8768,7 +9259,7 @@
         "cfp": {
             "url": "https://sessionize.com/azure-bootcamp-switzerland-2027/",
             "endDate": "2027-02-28",
-            "daysRemaining": 76,
+            "daysRemaining": 75,
             "status": "open"
         },
         "source": "developers.events",
@@ -8795,7 +9286,7 @@
         "cfp": {
             "url": "https://sessionize.com/hidden-costs-of-ai-2027/",
             "endDate": "2027-02-15",
-            "daysRemaining": 63,
+            "daysRemaining": 62,
             "status": "open"
         },
         "source": "developers.events",
@@ -8820,7 +9311,7 @@
         "cfp": {
             "url": "https://conference-hall.io/techready-2027",
             "endDate": "2027-03-28",
-            "daysRemaining": 104,
+            "daysRemaining": 103,
             "status": "open"
         },
         "source": "developers.events",
@@ -8828,6 +9319,54 @@
         "subDomains": [],
         "tags": [],
         "id": "ee9684fc915f"
+    },
+    {
+        "name": "LLMday NYC 2027 Q2",
+        "url": "https://llmday.com/2027-nyc-q2/",
+        "startDate": "2027-06-10",
+        "endDate": "2027-06-10",
+        "location": {
+            "city": "New York, NY",
+            "country": "USA",
+            "raw": "New York, NY (USA)",
+            "lat": 40.7128,
+            "lng": -74.006
+        },
+        "online": false,
+        "cfp": {
+            "url": "https://cfp.ninja/e/llmday-2027-nyc-q2",
+            "endDate": "2027-05-13",
+            "daysRemaining": 149,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "ai",
+        "subDomains": [],
+        "tags": [],
+        "id": "d0e945802799"
+    },
+    {
+        "name": "Conf42 AI Governance 2027",
+        "url": "https://www.conf42.com/aigovernance2027",
+        "startDate": "2027-06-10",
+        "endDate": "2027-06-10",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-aigovernance-2027",
+            "endDate": "2027-05-13",
+            "daysRemaining": 149,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "b4da1be1707f"
     },
     {
         "name": "PG DATA 2027",
@@ -8845,7 +9384,7 @@
         "cfp": {
             "url": "https://sessionize.com/pg-data-2027/",
             "endDate": "2027-01-11",
-            "daysRemaining": 28,
+            "daysRemaining": 27,
             "status": "open"
         },
         "source": "developers.events",
@@ -8868,7 +9407,7 @@
         "cfp": {
             "url": "https://sessionize.com/data-saturday-croatia-2027/",
             "endDate": "2026-12-31",
-            "daysRemaining": 17,
+            "daysRemaining": 16,
             "status": "open"
         },
         "source": "developers.events",
@@ -8893,7 +9432,7 @@
         "cfp": {
             "url": "https://pretalx.com/bbuzz27/cfp",
             "endDate": "2027-02-21",
-            "daysRemaining": 69,
+            "daysRemaining": 68,
             "status": "open"
         },
         "source": "developers.events",
@@ -8918,7 +9457,7 @@
         "cfp": {
             "url": "https://sessionize.com/cloud-native-summit-2027/",
             "endDate": "2027-02-28",
-            "daysRemaining": 76,
+            "daysRemaining": 75,
             "status": "open"
         },
         "source": "developers.events",
@@ -8943,7 +9482,7 @@
         "cfp": {
             "url": "https://sessionize.com/ila-8th-women-and-leadership-conference/",
             "endDate": "2026-11-13",
-            "daysRemaining": -31,
+            "daysRemaining": -32,
             "status": "closed"
         },
         "source": "developers.events",
@@ -8968,7 +9507,7 @@
         "cfp": {
             "url": "https://sessionize.com/eppc27/",
             "endDate": "2027-01-13",
-            "daysRemaining": 30,
+            "daysRemaining": 29,
             "status": "open"
         },
         "source": "developers.events",
@@ -8976,6 +9515,31 @@
         "subDomains": [],
         "tags": [],
         "id": "c9284079a47e"
+    },
+    {
+        "name": "Convergence",
+        "url": "https://www.convergescience.org/",
+        "startDate": "2027-06-16",
+        "endDate": "2027-06-18",
+        "location": {
+            "city": "Montreal",
+            "country": "Canada",
+            "raw": "Montreal (Canada)",
+            "lat": 45.5017,
+            "lng": -73.5673
+        },
+        "online": false,
+        "cfp": {
+            "url": "https://pretalx.com/convergence-2027/cfp",
+            "endDate": "2027-01-31",
+            "daysRemaining": 47,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "24c4c89a838b"
     },
     {
         "name": "Devoxx Poland 2027",
@@ -8993,7 +9557,7 @@
         "cfp": {
             "url": "https://devoxxpl27.cfp.dev/",
             "endDate": "2027-02-28",
-            "daysRemaining": 76,
+            "daysRemaining": 75,
             "status": "open"
         },
         "source": "developers.events",
@@ -9018,7 +9582,7 @@
         "cfp": {
             "url": "https://sessionize.com/eduwebsummit2027/",
             "endDate": "2026-12-18",
-            "daysRemaining": 4,
+            "daysRemaining": 3,
             "status": "open"
         },
         "source": "developers.events",
@@ -9043,7 +9607,7 @@
         "cfp": {
             "url": "https://sessionize.com/aws-community-summit-birmingham-20266087/",
             "endDate": "2027-04-29",
-            "daysRemaining": 136,
+            "daysRemaining": 135,
             "status": "open"
         },
         "source": "developers.events",
@@ -9070,7 +9634,7 @@
         "cfp": {
             "url": "https://sessionize.com/owasp-global-appsec-eu-2027-cfp-vienn/",
             "endDate": "2027-01-29",
-            "daysRemaining": 46,
+            "daysRemaining": 45,
             "status": "open"
         },
         "source": "developers.events",
@@ -9095,7 +9659,7 @@
         "cfp": {
             "url": "https://sessionize.com/ai-conf-2027/",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -9103,6 +9667,29 @@
         "subDomains": [],
         "tags": [],
         "id": "7eac37e047fc"
+    },
+    {
+        "name": "Conf42 Feature Flags 2027",
+        "url": "https://www.conf42.com/featureflags2027",
+        "startDate": "2027-06-24",
+        "endDate": "2027-06-24",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-featureflags-2027",
+            "endDate": "2027-05-27",
+            "daysRemaining": 163,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "d07b2f2706b9"
     }
 ],
     "July 2027": [
@@ -9122,7 +9709,7 @@
         "cfp": {
             "url": "https://conference-hall.io/sunny-tech-2027",
             "endDate": "2027-02-28",
-            "daysRemaining": 76,
+            "daysRemaining": 75,
             "status": "open"
         },
         "source": "developers.events",
@@ -9147,7 +9734,7 @@
         "cfp": {
             "url": "https://conference-hall.io/normandie-ai-2026",
             "endDate": "2027-05-13",
-            "daysRemaining": 150,
+            "daysRemaining": 149,
             "status": "open"
         },
         "source": "developers.events",
@@ -9170,7 +9757,7 @@
         "cfp": {
             "url": "https://sessionize.com/power-summit-14-15-juli-2026-copy/",
             "endDate": "2027-01-01",
-            "daysRemaining": 18,
+            "daysRemaining": 17,
             "status": "open"
         },
         "source": "developers.events",
@@ -9195,7 +9782,7 @@
         "cfp": {
             "url": "https://sessionize.com/aha-homebrew-con-2027/",
             "endDate": "2027-01-20",
-            "daysRemaining": 37,
+            "daysRemaining": 36,
             "status": "open"
         },
         "source": "developers.events",
@@ -9220,7 +9807,7 @@
         "cfp": {
             "url": "https://sessionize.com/bsidescdmx27/",
             "endDate": "2027-04-17",
-            "daysRemaining": 124,
+            "daysRemaining": 123,
             "status": "open"
         },
         "source": "developers.events",
@@ -9245,7 +9832,7 @@
         "cfp": {
             "url": "https://sessionize.com/SCS2027/",
             "endDate": "2027-01-06",
-            "daysRemaining": 23,
+            "daysRemaining": 22,
             "status": "open"
         },
         "source": "developers.events",
@@ -9272,7 +9859,7 @@
         "cfp": {
             "url": "https://sessionize.com/VSLAILMSHQ27/",
             "endDate": "2026-12-14",
-            "daysRemaining": 0,
+            "daysRemaining": -1,
             "status": "closed"
         },
         "source": "developers.events",
@@ -9297,7 +9884,7 @@
         "cfp": {
             "url": "https://sessionize.com/TMCLMSHQ27/",
             "endDate": "2026-12-14",
-            "daysRemaining": 0,
+            "daysRemaining": -1,
             "status": "closed"
         },
         "source": "developers.events",
@@ -9320,7 +9907,7 @@
         "cfp": {
             "url": "https://pretalx.com/juliacon-2027/cfp",
             "endDate": "2027-01-15",
-            "daysRemaining": 32,
+            "daysRemaining": 31,
             "status": "open"
         },
         "source": "developers.events",
@@ -9345,7 +9932,7 @@
         "cfp": {
             "url": "https://sessionize.com/renderatl-2027/",
             "endDate": "2027-02-28",
-            "daysRemaining": 76,
+            "daysRemaining": 75,
             "status": "open"
         },
         "source": "developers.events",
@@ -9353,6 +9940,29 @@
         "subDomains": [],
         "tags": [],
         "id": "eb5f2f78f31c"
+    },
+    {
+        "name": "Conf42 Software Supply Chain Security 2027",
+        "url": "https://www.conf42.com/supplychain2027",
+        "startDate": "2027-08-19",
+        "endDate": "2027-08-19",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-supplychain-2027",
+            "endDate": "2027-07-22",
+            "daysRemaining": 219,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "security",
+        "subDomains": [],
+        "tags": [],
+        "id": "1d078730c7b8"
     },
     {
         "name": "DynamicsCon Regional Midwest 2027",
@@ -9370,7 +9980,7 @@
         "cfp": {
             "url": "https://sessionize.com/dynamicscon-regional-midwest-USA/",
             "endDate": "2027-05-31",
-            "daysRemaining": 168,
+            "daysRemaining": 167,
             "status": "open"
         },
         "source": "developers.events",
@@ -9397,7 +10007,7 @@
         "cfp": {
             "url": "https://sessionize.com/cyb3r-days-2027/",
             "endDate": "2027-02-27",
-            "daysRemaining": 75,
+            "daysRemaining": 74,
             "status": "open"
         },
         "source": "developers.events",
@@ -9420,7 +10030,7 @@
         "cfp": {
             "url": "https://sessionize.com/escape-2027/",
             "endDate": "2027-03-31",
-            "daysRemaining": 107,
+            "daysRemaining": 106,
             "status": "open"
         },
         "source": "developers.events",
@@ -9428,6 +10038,29 @@
         "subDomains": [],
         "tags": [],
         "id": "c1aa244f055c"
+    },
+    {
+        "name": "Conf42 AI Evals 2027",
+        "url": "https://www.conf42.com/aievals2027",
+        "startDate": "2027-09-09",
+        "endDate": "2027-09-09",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-aievals-2027",
+            "endDate": "2027-08-12",
+            "daysRemaining": 240,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "ab989fa51b44"
     },
     {
         "name": "Infobip Shift Zadar 2027",
@@ -9443,7 +10076,7 @@
         "cfp": {
             "url": "https://sessionize.com/infobip-shift-zadar-2027/",
             "endDate": "2027-06-25",
-            "daysRemaining": 193,
+            "daysRemaining": 192,
             "status": "open"
         },
         "source": "developers.events",
@@ -9468,7 +10101,7 @@
         "cfp": {
             "url": "https://sessionize.com/bsides-krakow-2027/",
             "endDate": "2027-06-30",
-            "daysRemaining": 198,
+            "daysRemaining": 197,
             "status": "open"
         },
         "source": "developers.events",
@@ -9493,7 +10126,7 @@
         "cfp": {
             "url": "https://starwestconf.com/speak-starwest",
             "endDate": "2027-01-31",
-            "daysRemaining": 48,
+            "daysRemaining": 47,
             "status": "open"
         },
         "source": "developers.events",
@@ -9501,6 +10134,29 @@
         "subDomains": [],
         "tags": [],
         "id": "ce6128f0cda3"
+    },
+    {
+        "name": "Conf42 AI Agents 2027",
+        "url": "https://www.conf42.com/agents2027",
+        "startDate": "2027-09-23",
+        "endDate": "2027-09-23",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-agents-2027",
+            "endDate": "2027-08-26",
+            "daysRemaining": 254,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "b599bd18f0f2"
     },
     {
         "name": "CMS Conf 2027",
@@ -9518,7 +10174,7 @@
         "cfp": {
             "url": "https://sessionize.com/cms-conf-2027/",
             "endDate": "2027-04-29",
-            "daysRemaining": 136,
+            "daysRemaining": 135,
             "status": "open"
         },
         "source": "developers.events",
@@ -9543,7 +10199,7 @@
         "cfp": {
             "url": "https://sessionize.com/civo-navigate-london-2027/",
             "endDate": "2026-11-30",
-            "daysRemaining": -14,
+            "daysRemaining": -15,
             "status": "closed"
         },
         "source": "developers.events",
@@ -9568,7 +10224,7 @@
         "cfp": {
             "url": "https://sessionize.com/aws-community-summit-manchester-20265638/",
             "endDate": "2027-06-30",
-            "daysRemaining": 198,
+            "daysRemaining": 197,
             "status": "open"
         },
         "source": "developers.events",
@@ -9581,6 +10237,29 @@
     }
 ],
     "October 2027": [
+    {
+        "name": "Conf42 Context Engineering 2027",
+        "url": "https://www.conf42.com/context2027",
+        "startDate": "2027-10-14",
+        "endDate": "2027-10-14",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-context-2027",
+            "endDate": "2027-09-16",
+            "daysRemaining": 275,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "d8030f15db2c"
+    },
     {
         "name": "dotAI",
         "url": "https://www.dotai.io/",
@@ -9597,7 +10276,7 @@
         "cfp": {
             "url": "https://www.dotai.io/cfp2027",
             "endDate": "2027-05-03",
-            "daysRemaining": 140,
+            "daysRemaining": 139,
             "status": "open"
         },
         "source": "developers.events",
@@ -9622,7 +10301,7 @@
         "cfp": {
             "url": "https://cfp.offensivecon.jp",
             "endDate": "2027-08-01",
-            "daysRemaining": 230,
+            "daysRemaining": 229,
             "status": "open"
         },
         "source": "developers.events",
@@ -9649,7 +10328,7 @@
         "cfp": {
             "url": "https://sessionize.com/arcasiles-speaker-matching-program-spain/",
             "endDate": "2027-11-06",
-            "daysRemaining": 327,
+            "daysRemaining": 326,
             "status": "open"
         },
         "source": "developers.events",
@@ -9657,6 +10336,77 @@
         "subDomains": [],
         "tags": [],
         "id": "eeca2af4a5a0"
+    },
+    {
+        "name": "Conf42 Platform Engineering 2027",
+        "url": "https://www.conf42.com/platform2027",
+        "startDate": "2027-11-18",
+        "endDate": "2027-11-18",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-platform-2027",
+            "endDate": "2027-10-21",
+            "daysRemaining": 310,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "cloud",
+        "subDomains": [],
+        "tags": [],
+        "id": "9d5d413e0ff0"
+    }
+],
+    "December 2027": [
+    {
+        "name": "Conf42 Software Delivery 2027",
+        "url": "https://www.conf42.com/softwaredelivery2027",
+        "startDate": "2027-12-02",
+        "endDate": "2027-12-02",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-softwaredelivery-2027",
+            "endDate": "2027-11-04",
+            "daysRemaining": 324,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "e689ddf5d93f"
+    },
+    {
+        "name": "Conf42 Chaos Engineering 2027",
+        "url": "https://www.conf42.com/chaos2027",
+        "startDate": "2027-12-16",
+        "endDate": "2027-12-16",
+        "location": {
+            "city": "Online",
+            "country": "",
+            "raw": "Online"
+        },
+        "online": true,
+        "cfp": {
+            "url": "https://cfp.ninja/e/conf42-chaos-2027",
+            "endDate": "2027-11-18",
+            "daysRemaining": 338,
+            "status": "open"
+        },
+        "source": "developers.events",
+        "domain": "general",
+        "subDomains": [],
+        "tags": [],
+        "id": "fe1bcf5929dd"
     }
 ],
     "TBD": [
@@ -16369,26 +17119,6 @@
         "source": "wikicfp",
         "subDomains": [],
         "id": "3086f0b8f1bb"
-    },
-    {
-        "name": "CISC 2027",
-        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204725&copyownerid=201562",
-        "startDate": null,
-        "endDate": null,
-        "location": {
-            "city": "",
-            "country": "",
-            "raw": "",
-            "lat": 48.8566,
-            "lng": 2.3522
-        },
-        "online": false,
-        "cfp": null,
-        "domain": "general",
-        "tags": [],
-        "source": "wikicfp",
-        "subDomains": [],
-        "id": "4da05c7ea327"
     },
     {
         "name": "SPIE ICMVA 2027",
