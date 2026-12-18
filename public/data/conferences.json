@@ -1,20 +1,20 @@
 {
-  "lastUpdated": "2026-12-18T00:03:32.706769Z",
+  "lastUpdated": "2026-12-18T06:07:05.278298Z",
   "stats": {
-    "total": 1397,
+    "total": 1396,
     "withOpenCFP": 236,
-    "withLocation": 1313,
+    "withLocation": 1312,
     "byDomain": {
-        "general": 1105,
+        "general": 1106,
         "cloud": 28,
         "mobile": 3,
         "software": 29,
-        "web": 19,
+        "web": 20,
         "data": 8,
         "security": 35,
         "devops": 8,
         "opensource": 19,
-        "ai": 59,
+        "ai": 56,
         "academic": 84
     }
 },
@@ -12989,7 +12989,7 @@
         "id": "6fc73807a382"
     },
     {
-        "name": "ICICT--EI 2027",
+        "name": "ICICT 2027",
         "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194961&copyownerid=13881",
         "startDate": null,
         "endDate": null,
@@ -13005,8 +13005,11 @@
         "domain": "general",
         "tags": [],
         "source": "wikicfp",
+        "sources": [
+            "wikicfp"
+        ],
         "subDomains": [],
-        "id": "fa8900b57958"
+        "id": "c186627578ed"
     },
     {
         "name": "ICAIBD--EI 2027",
@@ -16222,6 +16225,26 @@
         "id": "4d7b8383f45b"
     },
     {
+        "name": "MuWeb 2027",
+        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204931&copyownerid=201658",
+        "startDate": null,
+        "endDate": null,
+        "location": {
+            "city": "",
+            "country": "",
+            "raw": "",
+            "lat": 48.8566,
+            "lng": 2.3522
+        },
+        "online": false,
+        "cfp": null,
+        "domain": "web",
+        "tags": [],
+        "source": "wikicfp",
+        "subDomains": [],
+        "id": "6a3924ff7cac"
+    },
+    {
         "name": "WASP  2027",
         "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204088&copyownerid=320",
         "startDate": null,
@@ -16260,6 +16283,26 @@
         "source": "wikicfp",
         "subDomains": [],
         "id": "a92a4760d238"
+    },
+    {
+        "name": "Wiki Workshop 2027",
+        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204927&copyownerid=201656",
+        "startDate": null,
+        "endDate": null,
+        "location": {
+            "city": "",
+            "country": "",
+            "raw": "",
+            "lat": 48.8566,
+            "lng": 2.3522
+        },
+        "online": false,
+        "cfp": null,
+        "domain": "academic",
+        "tags": [],
+        "source": "wikicfp",
+        "subDomains": [],
+        "id": "1b83c96256ef"
     },
     {
         "name": "GreenAI 2027",
@@ -16420,46 +16463,6 @@
         "source": "wikicfp",
         "subDomains": [],
         "id": "425cf187c401"
-    },
-    {
-        "name": "LInDA  2027",
-        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203731&copyownerid=320",
-        "startDate": null,
-        "endDate": null,
-        "location": {
-            "city": "",
-            "country": "",
-            "raw": "",
-            "lat": 48.8566,
-            "lng": 2.3522
-        },
-        "online": false,
-        "cfp": null,
-        "domain": "general",
-        "tags": [],
-        "source": "wikicfp",
-        "subDomains": [],
-        "id": "ae8fd527bf6d"
-    },
-    {
-        "name": "IberLEF 2027",
-        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204166&copyownerid=200909",
-        "startDate": null,
-        "endDate": null,
-        "location": {
-            "city": "",
-            "country": "",
-            "raw": "",
-            "lat": 48.8566,
-            "lng": 2.3522
-        },
-        "online": false,
-        "cfp": null,
-        "domain": "general",
-        "tags": [],
-        "source": "wikicfp",
-        "subDomains": [],
-        "id": "0594c57e83ca"
     },
     {
         "name": "IJWSC 2026",
@@ -17887,6 +17890,26 @@
         "id": "7145860136f3"
     },
     {
+        "name": "ISEAIC 2027",
+        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204974&copyownerid=163220",
+        "startDate": null,
+        "endDate": null,
+        "location": {
+            "city": "",
+            "country": "",
+            "raw": "",
+            "lat": 48.8566,
+            "lng": 2.3522
+        },
+        "online": false,
+        "cfp": null,
+        "domain": "general",
+        "tags": [],
+        "source": "wikicfp",
+        "subDomains": [],
+        "id": "76b566f99bcb"
+    },
+    {
         "name": "ICCCR--EI 2027",
         "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=201229&copyownerid=13881",
         "startDate": null,
@@ -18345,26 +18368,6 @@
         "source": "wikicfp",
         "subDomains": [],
         "id": "06a47a2d928b"
-    },
-    {
-        "name": "MLMI 2027",
-        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202619&copyownerid=13881",
-        "startDate": null,
-        "endDate": null,
-        "location": {
-            "city": "",
-            "country": "",
-            "raw": "",
-            "lat": 48.8566,
-            "lng": 2.3522
-        },
-        "online": false,
-        "cfp": null,
-        "domain": "ai",
-        "tags": [],
-        "source": "wikicfp",
-        "subDomains": [],
-        "id": "1a3a93a510e5"
     },
     {
         "name": "ICARA 2027",
@@ -19667,6 +19670,26 @@
         "id": "6505611b887c"
     },
     {
+        "name": "IEECIS 2026",
+        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204945&copyownerid=201665",
+        "startDate": null,
+        "endDate": null,
+        "location": {
+            "city": "",
+            "country": "",
+            "raw": "",
+            "lat": 48.8566,
+            "lng": 2.3522
+        },
+        "online": false,
+        "cfp": null,
+        "domain": "general",
+        "tags": [],
+        "source": "wikicfp",
+        "subDomains": [],
+        "id": "c8a29b9dc219"
+    },
+    {
         "name": "IEEE ICCCS 2027",
         "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195316&copyownerid=13881",
         "startDate": null,
@@ -19687,7 +19710,7 @@
         "id": "4c6d0f9ac9e2"
     },
     {
-        "name": "ICICT 2027",
+        "name": "Springer ICICT 2027",
         "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194960&copyownerid=13881",
         "startDate": null,
         "endDate": null,
@@ -19703,11 +19726,8 @@
         "domain": "general",
         "tags": [],
         "source": "wikicfp",
-        "sources": [
-            "wikicfp"
-        ],
         "subDomains": [],
-        "id": "a504d02d99fe"
+        "id": "6b12883e9ef1"
     },
     {
         "name": "CAICE 2027",
@@ -20110,26 +20130,6 @@
         "id": "aea5627b1f4b"
     },
     {
-        "name": "CTML--EI 2027",
-        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204565&copyownerid=13881",
-        "startDate": null,
-        "endDate": null,
-        "location": {
-            "city": "",
-            "country": "",
-            "raw": "",
-            "lat": 48.8566,
-            "lng": 2.3522
-        },
-        "online": false,
-        "cfp": null,
-        "domain": "ai",
-        "tags": [],
-        "source": "wikicfp",
-        "subDomains": [],
-        "id": "aeec79af606d"
-    },
-    {
         "name": "ICALP 2027",
         "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202656&copyownerid=182219",
         "startDate": null,
@@ -20252,26 +20252,6 @@
         "id": "18fcbf42e089"
     },
     {
-        "name": "AHPCAI 2026",
-        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203245&copyownerid=163220",
-        "startDate": null,
-        "endDate": null,
-        "location": {
-            "city": "",
-            "country": "",
-            "raw": "",
-            "lat": 48.8566,
-            "lng": 2.3522
-        },
-        "online": false,
-        "cfp": null,
-        "domain": "general",
-        "tags": [],
-        "source": "wikicfp",
-        "subDomains": [],
-        "id": "113943d0944b"
-    },
-    {
         "name": "ACM ICACS 2026",
         "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=192791&copyownerid=13881",
         "startDate": null,
@@ -20290,6 +20270,26 @@
         "source": "wikicfp",
         "subDomains": [],
         "id": "868b6984eac8"
+    },
+    {
+        "name": "AHPCAI 2026",
+        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=203245&copyownerid=163220",
+        "startDate": null,
+        "endDate": null,
+        "location": {
+            "city": "",
+            "country": "",
+            "raw": "",
+            "lat": 48.8566,
+            "lng": 2.3522
+        },
+        "online": false,
+        "cfp": null,
+        "domain": "general",
+        "tags": [],
+        "source": "wikicfp",
+        "subDomains": [],
+        "id": "113943d0944b"
     },
     {
         "name": "ICMML 2026",
@@ -20352,26 +20352,6 @@
         "id": "452a227db7aa"
     },
     {
-        "name": "EIRIS 2026",
-        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194147&copyownerid=182680",
-        "startDate": null,
-        "endDate": null,
-        "location": {
-            "city": "",
-            "country": "",
-            "raw": "",
-            "lat": 48.8566,
-            "lng": 2.3522
-        },
-        "online": false,
-        "cfp": null,
-        "domain": "general",
-        "tags": [],
-        "source": "wikicfp",
-        "subDomains": [],
-        "id": "a940ddd81316"
-    },
-    {
         "name": "IAR 2026",
         "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=202658&copyownerid=182680",
         "startDate": null,
@@ -20390,6 +20370,26 @@
         "source": "wikicfp",
         "subDomains": [],
         "id": "345d13f145ce"
+    },
+    {
+        "name": "EIRIS 2026",
+        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194147&copyownerid=182680",
+        "startDate": null,
+        "endDate": null,
+        "location": {
+            "city": "",
+            "country": "",
+            "raw": "",
+            "lat": 48.8566,
+            "lng": 2.3522
+        },
+        "online": false,
+        "cfp": null,
+        "domain": "general",
+        "tags": [],
+        "source": "wikicfp",
+        "subDomains": [],
+        "id": "a940ddd81316"
     },
     {
         "name": "ASMA 2026",
@@ -20692,26 +20692,6 @@
         "id": "ed6843e3810e"
     },
     {
-        "name": "AASIP 2026",
-        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194963&copyownerid=163220",
-        "startDate": null,
-        "endDate": null,
-        "location": {
-            "city": "",
-            "country": "",
-            "raw": "",
-            "lat": 48.8566,
-            "lng": 2.3522
-        },
-        "online": false,
-        "cfp": null,
-        "domain": "general",
-        "tags": [],
-        "source": "wikicfp",
-        "subDomains": [],
-        "id": "3f5a7e7c7879"
-    },
-    {
         "name": "ISAAC 2026",
         "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=195309&copyownerid=186342",
         "startDate": null,
@@ -20730,6 +20710,26 @@
         "source": "wikicfp",
         "subDomains": [],
         "id": "ed20ecc26511"
+    },
+    {
+        "name": "AASIP 2026",
+        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=194963&copyownerid=163220",
+        "startDate": null,
+        "endDate": null,
+        "location": {
+            "city": "",
+            "country": "",
+            "raw": "",
+            "lat": 48.8566,
+            "lng": 2.3522
+        },
+        "online": false,
+        "cfp": null,
+        "domain": "general",
+        "tags": [],
+        "source": "wikicfp",
+        "subDomains": [],
+        "id": "3f5a7e7c7879"
     },
     {
         "name": "CISAT 2026",
@@ -20950,48 +20950,6 @@
         "source": "wikicfp",
         "subDomains": [],
         "id": "fcc041b94a38"
-    },
-    {
-        "name": "IEEE-ASENS 2026",
-        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=191529&copyownerid=163220",
-        "startDate": null,
-        "endDate": null,
-        "location": {
-            "city": "",
-            "country": "",
-            "raw": "",
-            "lat": 48.8566,
-            "lng": 2.3522
-        },
-        "online": false,
-        "cfp": null,
-        "domain": "academic",
-        "tags": [],
-        "source": "wikicfp",
-        "subDomains": [],
-        "id": "41be09b76121"
-    },
-    {
-        "name": "CACML 2026",
-        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=172661&copyownerid=163993",
-        "startDate": null,
-        "endDate": null,
-        "location": {
-            "city": "",
-            "country": "",
-            "raw": "",
-            "lat": 48.8566,
-            "lng": 2.3522
-        },
-        "online": false,
-        "cfp": null,
-        "domain": "ai",
-        "tags": [],
-        "source": "wikicfp",
-        "subDomains": [
-            "academic"
-        ],
-        "id": "8fe511b095d7"
     },
     {
         "name": "DCOSS-IoT  2027",
@@ -23991,6 +23949,26 @@
         "source": "wikicfp",
         "subDomains": [],
         "id": "fadf3ff03acd"
+    },
+    {
+        "name": "ESORICS 2027",
+        "url": "http://www.wikicfp.com/cfp/servlet/event.showcfp?eventid=204965&copyownerid=201669",
+        "startDate": null,
+        "endDate": null,
+        "location": {
+            "city": "",
+            "country": "",
+            "raw": "",
+            "lat": 48.8566,
+            "lng": 2.3522
+        },
+        "online": false,
+        "cfp": null,
+        "domain": "general",
+        "tags": [],
+        "source": "wikicfp",
+        "subDomains": [],
+        "id": "259c47d81d4b"
     },
     {
         "name": "HistoCrypt 2027",
